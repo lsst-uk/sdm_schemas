@@ -1,0 +1,339 @@
+---
+name: twomass
+'@id': '#twomass'
+description: Database twomass
+tables:
+- name: twomass_psc
+  '@id': '#twomass_psc'
+  description: 2MASS PSC table
+  columns:
+  - name: cx
+    '@id': '#twomass_psc.cx'
+    datatype: double
+    description: cx_
+    mysql:datatype: DOUBLE
+  - name: cy
+    '@id': '#twomass_psc.cy'
+    datatype: double
+    description: cy_
+    mysql:datatype: DOUBLE
+  - name: cz
+    '@id': '#twomass_psc.cz'
+    datatype: double
+    description: cz_
+    mysql:datatype: DOUBLE
+  - name: htmID
+    '@id': '#twomass_psc.htmID'
+    datatype: long
+    description: htmID
+    mysql:datatype: BIGINT
+  - name: ra
+    '@id': '#twomass_psc.ra'
+    datatype: double
+    description: ra_
+    mysql:datatype: DOUBLE
+  - name: dec
+    '@id': '#twomass_psc.dec'
+    datatype: double
+    description: dec
+    mysql:datatype: DOUBLE
+  - name: err_maj
+    '@id': '#twomass_psc.err_maj'
+    datatype: float
+    description: err_maj
+    mysql:datatype: FLOAT
+  - name: err_min
+    '@id': '#twomass_psc.err_min'
+    datatype: float
+    description: err_min
+    mysql:datatype: FLOAT
+  - name: err_ang
+    '@id': '#twomass_psc.err_ang'
+    datatype: short
+    description: err_ang
+    mysql:datatype: SMALLINT
+  - name: designation
+    '@id': '#twomass_psc.designation'
+    datatype: string
+    description: designation
+    mysql:datatype: VARCHAR(17)
+  - name: j_m
+    '@id': '#twomass_psc.j_m'
+    datatype: float
+    description: j_m
+    mysql:datatype: FLOAT
+  - name: j_cmsig
+    '@id': '#twomass_psc.j_cmsig'
+    datatype: float
+    description: j_cmsig
+    mysql:datatype: FLOAT
+  - name: j_msigcom
+    '@id': '#twomass_psc.j_msigcom'
+    datatype: float
+    description: j_msigcom
+    mysql:datatype: FLOAT
+  - name: j_snr
+    '@id': '#twomass_psc.j_snr'
+    datatype: float
+    description: j_snr
+    mysql:datatype: FLOAT
+  - name: h_m
+    '@id': '#twomass_psc.h_m'
+    datatype: float
+    description: h_m
+    mysql:datatype: FLOAT
+  - name: h_cmsig
+    '@id': '#twomass_psc.h_cmsig'
+    datatype: float
+    description: h_cmsig
+    mysql:datatype: FLOAT
+  - name: h_msigcom
+    '@id': '#twomass_psc.h_msigcom'
+    datatype: float
+    description: h_msigcom
+    mysql:datatype: FLOAT
+  - name: h_snr
+    '@id': '#twomass_psc.h_snr'
+    datatype: float
+    description: h_snr
+    mysql:datatype: FLOAT
+  - name: k_m
+    '@id': '#twomass_psc.k_m'
+    datatype: float
+    description: k_m
+    mysql:datatype: FLOAT
+  - name: k_cmsig
+    '@id': '#twomass_psc.k_cmsig'
+    datatype: float
+    description: k_cmsig
+    mysql:datatype: FLOAT
+  - name: k_msigcom
+    '@id': '#twomass_psc.k_msigcom'
+    datatype: float
+    description: k_msigcom
+    mysql:datatype: FLOAT
+  - name: k_snr
+    '@id': '#twomass_psc.k_snr'
+    datatype: float
+    description: k_snr
+    mysql:datatype: FLOAT
+  - name: ph_qual
+    '@id': '#twomass_psc.ph_qual'
+    datatype: string
+    description: ph_qual
+    mysql:datatype: VARCHAR(3)
+  - name: rd_flg
+    '@id': '#twomass_psc.rd_flg'
+    datatype: string
+    description: rd_flg
+    mysql:datatype: VARCHAR(3)
+  - name: bl_flg
+    '@id': '#twomass_psc.bl_flg'
+    datatype: string
+    description: bl_flg
+    mysql:datatype: VARCHAR(3)
+  - name: cc_flg
+    '@id': '#twomass_psc.cc_flg'
+    datatype: string
+    description: cc_flg
+    mysql:datatype: VARCHAR(3)
+  - name: ndet
+    '@id': '#twomass_psc.ndet'
+    datatype: string
+    description: ndet
+    mysql:datatype: VARCHAR(6)
+  - name: prox
+    '@id': '#twomass_psc.prox'
+    datatype: float
+    description: prox
+    mysql:datatype: FLOAT
+  - name: pxpa
+    '@id': '#twomass_psc.pxpa'
+    datatype: short
+    description: pxpa
+    mysql:datatype: SMALLINT
+  - name: pxcntr
+    '@id': '#twomass_psc.pxcntr'
+    datatype: int
+    description: pxcntr
+    mysql:datatype: INT
+  - name: gal_contam
+    '@id': '#twomass_psc.gal_contam'
+    datatype: short
+    description: gal_contam
+    mysql:datatype: SMALLINT
+  - name: mp_flg
+    '@id': '#twomass_psc.mp_flg'
+    datatype: short
+    description: mp_flg
+    mysql:datatype: SMALLINT
+  - name: pts_key
+    '@id': '#twomass_psc.pts_key'
+    datatype: int
+    description: pts_key
+    mysql:datatype: INT
+  - name: hemis
+    '@id': '#twomass_psc.hemis'
+    datatype: string
+    description: hemis
+    mysql:datatype: VARCHAR(1)
+  - name: obsdate
+    '@id': '#twomass_psc.obsdate'
+    datatype: timestamp
+    description: obsdate
+    mysql:datatype: DATETIME
+  - name: scan
+    '@id': '#twomass_psc.scan'
+    datatype: short
+    description: scan
+    mysql:datatype: SMALLINT
+  - name: glon
+    '@id': '#twomass_psc.glon'
+    datatype: float
+    description: glon
+    mysql:datatype: FLOAT
+  - name: glat
+    '@id': '#twomass_psc.glat'
+    datatype: float
+    description: glat
+    mysql:datatype: FLOAT
+  - name: x_scan
+    '@id': '#twomass_psc.x_scan'
+    datatype: float
+    description: x_scan
+    mysql:datatype: FLOAT
+  - name: jdate
+    '@id': '#twomass_psc.jdate'
+    datatype: double
+    description: jdate
+    mysql:datatype: DOUBLE
+  - name: j_psfchi
+    '@id': '#twomass_psc.j_psfchi'
+    datatype: float
+    description: j_psfchi
+    mysql:datatype: FLOAT
+  - name: h_psfchi
+    '@id': '#twomass_psc.h_psfchi'
+    datatype: float
+    description: h_psfchi
+    mysql:datatype: FLOAT
+  - name: k_psfchi
+    '@id': '#twomass_psc.k_psfchi'
+    datatype: float
+    description: k_psfchi
+    mysql:datatype: FLOAT
+  - name: j_m_stdap
+    '@id': '#twomass_psc.j_m_stdap'
+    datatype: float
+    description: j_m_stdap
+    mysql:datatype: FLOAT
+  - name: j_msig_stdap
+    '@id': '#twomass_psc.j_msig_stdap'
+    datatype: float
+    description: j_msig_stdap
+    mysql:datatype: FLOAT
+  - name: h_m_stdap
+    '@id': '#twomass_psc.h_m_stdap'
+    datatype: float
+    description: h_m_stdap
+    mysql:datatype: FLOAT
+  - name: h_msig_stdap
+    '@id': '#twomass_psc.h_msig_stdap'
+    datatype: float
+    description: h_msig_stdap
+    mysql:datatype: FLOAT
+  - name: k_m_stdap
+    '@id': '#twomass_psc.k_m_stdap'
+    datatype: float
+    description: k_m_stdap
+    mysql:datatype: FLOAT
+  - name: k_msig_stdap
+    '@id': '#twomass_psc.k_msig_stdap'
+    datatype: float
+    description: k_msig_stdap
+    mysql:datatype: FLOAT
+  - name: dist_edge_ns
+    '@id': '#twomass_psc.dist_edge_ns'
+    datatype: int
+    description: dist_edge_ns
+    mysql:datatype: INT
+  - name: dist_edge_ew
+    '@id': '#twomass_psc.dist_edge_ew'
+    datatype: int
+    description: dist_edge_ew
+    mysql:datatype: INT
+  - name: dist_edge_flg
+    '@id': '#twomass_psc.dist_edge_flg'
+    datatype: string
+    description: dist_edge_flg
+    mysql:datatype: VARCHAR(2)
+  - name: dup_src
+    '@id': '#twomass_psc.dup_src'
+    datatype: short
+    description: dup_src
+    mysql:datatype: SMALLINT
+  - name: use_src
+    '@id': '#twomass_psc.use_src'
+    datatype: short
+    description: use_src
+    mysql:datatype: SMALLINT
+  - name: a
+    '@id': '#twomass_psc.a'
+    datatype: string
+    description: a__
+    mysql:datatype: VARCHAR(1)
+  - name: dist_opt
+    '@id': '#twomass_psc.dist_opt'
+    datatype: float
+    description: dist_opt
+    mysql:datatype: FLOAT
+  - name: phi_opt
+    '@id': '#twomass_psc.phi_opt'
+    datatype: short
+    description: phi_opt
+    mysql:datatype: SMALLINT
+  - name: b_m_opt
+    '@id': '#twomass_psc.b_m_opt'
+    datatype: float
+    description: b_m_opt
+    mysql:datatype: FLOAT
+  - name: vr_m_opt
+    '@id': '#twomass_psc.vr_m_opt'
+    datatype: float
+    description: vr_m_opt
+    mysql:datatype: FLOAT
+  - name: nopt_mchs
+    '@id': '#twomass_psc.nopt_mchs'
+    datatype: short
+    description: nopt_mchs
+    mysql:datatype: SMALLINT
+  - name: ext_key
+    '@id': '#twomass_psc.ext_key'
+    datatype: int
+    description: ext_key
+    mysql:datatype: INT
+  - name: scan_key
+    '@id': '#twomass_psc.scan_key'
+    datatype: int
+    description: scan_key
+    mysql:datatype: INT
+  - name: coadd_key
+    '@id': '#twomass_psc.coadd_key'
+    datatype: int
+    description: coadd_key
+    mysql:datatype: INT
+  - name: coadd
+    '@id': '#twomass_psc.coadd'
+    datatype: short
+    description: coadd
+    mysql:datatype: SMALLINT
+  - name: chunkId
+    '@id': '#twomass_psc.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#twomass_psc.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
