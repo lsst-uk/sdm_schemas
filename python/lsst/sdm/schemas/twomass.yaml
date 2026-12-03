@@ -1,4 +1,3 @@
----
 name: twomass
 '@id': '#twomass'
 description: Database twomass
@@ -56,7 +55,9 @@ tables:
     '@id': '#twomass_psc.designation'
     datatype: string
     description: designation
+    length: 17
     mysql:datatype: VARCHAR(17)
+    votable:arraysize: '*'
   - name: j_m
     '@id': '#twomass_psc.j_m'
     datatype: float
@@ -121,27 +122,37 @@ tables:
     '@id': '#twomass_psc.ph_qual'
     datatype: string
     description: ph_qual
+    length: 3
     mysql:datatype: VARCHAR(3)
+    votable:arraysize: '*'
   - name: rd_flg
     '@id': '#twomass_psc.rd_flg'
     datatype: string
     description: rd_flg
+    length: 3
     mysql:datatype: VARCHAR(3)
+    votable:arraysize: '*'
   - name: bl_flg
     '@id': '#twomass_psc.bl_flg'
     datatype: string
     description: bl_flg
+    length: 3
     mysql:datatype: VARCHAR(3)
+    votable:arraysize: '*'
   - name: cc_flg
     '@id': '#twomass_psc.cc_flg'
     datatype: string
     description: cc_flg
+    length: 3
     mysql:datatype: VARCHAR(3)
+    votable:arraysize: '*'
   - name: ndet
     '@id': '#twomass_psc.ndet'
     datatype: string
     description: ndet
+    length: 6
     mysql:datatype: VARCHAR(6)
+    votable:arraysize: '*'
   - name: prox
     '@id': '#twomass_psc.prox'
     datatype: float
@@ -176,7 +187,9 @@ tables:
     '@id': '#twomass_psc.hemis'
     datatype: string
     description: hemis
+    length: 1
     mysql:datatype: VARCHAR(1)
+    votable:arraysize: '*'
   - name: obsdate
     '@id': '#twomass_psc.obsdate'
     datatype: timestamp
@@ -266,7 +279,9 @@ tables:
     '@id': '#twomass_psc.dist_edge_flg'
     datatype: string
     description: dist_edge_flg
+    length: 2
     mysql:datatype: VARCHAR(2)
+    votable:arraysize: '*'
   - name: dup_src
     '@id': '#twomass_psc.dup_src'
     datatype: short
@@ -281,7 +296,9 @@ tables:
     '@id': '#twomass_psc.a'
     datatype: string
     description: a__
+    length: 1
     mysql:datatype: VARCHAR(1)
+    votable:arraysize: '*'
   - name: dist_opt
     '@id': '#twomass_psc.dist_opt'
     datatype: float
