@@ -1,0 +1,642 @@
+name: macauff_gaia3xvhs
+'@id': '#macauff_gaia3xvhs'
+description: Match and non-match table for macauff cross-matches of Gaia DR3 and VHS DR7.
+tables:
+- name: gaia_nonmatches_astro_only
+  '@id': '#gaia_nonmatches_astro_only'
+  description: Objects in Gaia DR3 with no counterpart in the VHS catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: source_id
+    '@id': '#gaia_nonmatches_astro_only.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID.
+    mysql:datatype: BIGINT
+  - name: designation
+    '@id': '#gaia_nonmatches_astro_only.designation'
+    datatype: string
+    description: The Gaia DR3 object full designation.
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#gaia_nonmatches_astro_only.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#gaia_nonmatches_astro_only.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#gaia_nonmatches_astro_only.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: float
+  - name: g
+    '@id': '#gaia_nonmatches_astro_only.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: float
+  - name: rp
+    '@id': '#gaia_nonmatches_astro_only.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: float
+  - name: match_p
+    '@id': '#gaia_nonmatches_astro_only.match_p'
+    datatype: double
+    description: Overall probability that the Gaia source does not have a corresponding VHS detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#gaia_nonmatches_astro_only.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched VHS object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#gaia_nonmatches_astro_only.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the Gaia object and the nearest non-matched
+      VHS source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#gaia_nonmatches_astro_only.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the Gaia object and the nearest non-matched
+      VHS source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#gaia_nonmatches_astro_only.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#gaia_nonmatches_astro_only.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#gaia_nonmatches_astro_only.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: gaia_nonmatches_astro_photo
+  '@id': '#gaia_nonmatches_astro_photo'
+  description: Objects in Gaia DR3 with no counterpart in the VHS catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: source_id
+    '@id': '#gaia_nonmatches_astro_photo.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID.
+    mysql:datatype: BIGINT
+  - name: designation
+    '@id': '#gaia_nonmatches_astro_photo.designation'
+    datatype: string
+    description: The Gaia DR3 object full designation.
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#gaia_nonmatches_astro_photo.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#gaia_nonmatches_astro_photo.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#gaia_nonmatches_astro_photo.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: float
+  - name: g
+    '@id': '#gaia_nonmatches_astro_photo.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: float
+  - name: rp
+    '@id': '#gaia_nonmatches_astro_photo.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: float
+  - name: match_p
+    '@id': '#gaia_nonmatches_astro_photo.match_p'
+    datatype: double
+    description: Overall probability that the Gaia source does not have a corresponding VHS detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#gaia_nonmatches_astro_photo.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched VHS object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#gaia_nonmatches_astro_photo.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the Gaia object and the nearest non-matched
+      VHS source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#gaia_nonmatches_astro_photo.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the Gaia object and the nearest non-matched
+      VHS source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#gaia_nonmatches_astro_photo.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#gaia_nonmatches_astro_photo.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#gaia_nonmatches_astro_photo.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: matches_astro_only
+  '@id': '#matches_astro_only'
+  description: Counterpart associations between Gaia and VHS, as well as derived values from the cross-match process such as match probability and contamination flux.
+  columns:
+  - name: source_id
+    '@id': '#matches_astro_only.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID
+    mysql:datatype: BIGINT
+  - name: gaia_designation
+    '@id': '#matches_astro_only.gaia_designation'
+    datatype: string
+    description: The Gaia DR3 object full designation.
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#matches_astro_only.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#matches_astro_only.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#matches_astro_only.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: FLOAT
+  - name: g
+    '@id': '#matches_astro_only.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: FLOAT
+  - name: rp
+    '@id': '#matches_astro_only.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: FLOAT
+  - name: sourceid
+    '@id': '#matches_astro_only.sourceid'
+    datatype: long
+    description:  VHS SourceID.
+    mysql:datatype: BIGINT
+  - name: vhs_ra
+    '@id': '#matches_astro_only.vhs_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the VHS catalogue.
+    mysql:datatype: DOUBLE
+  - name: vhs_dec
+    '@id': '#matches_astro_only.vhs_dec'
+    datatype: double
+    description: VHS Declination.
+    mysql:datatype: DOUBLE
+  - name: y
+    '@id': '#matches_astro_only.y'
+    datatype: float
+    description: Y magnitude from VHS.
+    mysql:datatype: FLOAT
+  - name: j
+    '@id': '#matches_astro_only.j'
+    datatype: float
+    description: J magnitude from VHS.
+    mysql:datatype: FLOAT
+  - name: h
+    '@id': '#matches_astro_only.h'
+    datatype: float
+    description: H magnitude from VHS.
+    mysql:datatype: FLOAT
+  - name: k
+    '@id': '#matches_astro_only.k'
+    datatype: float
+    description: K magnitude from VHS.
+    mysql:datatype: FLOAT
+  - name: match_p
+    '@id': '#matches_astro_only.match_p'
+    datatype: double
+    description: Overall probability that the Gaia DR3 and VHS sources are detections of the same object, as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: separation
+    '@id': '#matches_astro_only.separation'
+    datatype: double
+    description: On-sky distance between the two detections, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: eta
+    '@id': '#matches_astro_only.eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of Gaia DR3-VHS match, as described by equation
+      37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: xi
+    '@id': '#matches_astro_only.xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of Gaia DR3-VHS match, as described by equation
+      38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#matches_astro_only.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: vhs_avg_cont
+    '@id': '#matches_astro_only.vhs_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated VHS PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f1
+    '@id': '#matches_astro_only.gaia_cont_f1'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 1% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f10
+    '@id': '#matches_astro_only.gaia_cont_f10'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 10% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: vhs_cont_f1
+    '@id': '#matches_astro_only.vhs_cont_f1'
+    datatype: double
+    description: Probability of VHS source having contaminant of at least 1% relative flux given its separation
+      from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: vhs_cont_f10
+    '@id': '#matches_astro_only.vhs_cont_f10'
+    datatype: double
+    description: Probability of VHS source having contaminant of at least 10% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: vhs_fit_sig
+    '@id': '#matches_astro_only.vhs_fit_sig'
+    datatype: double
+    description: Re-derived VHS astrometric uncertainty, based on ensemble neighbour separations as a
+      function of magnitude and quoted astrometric precision.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#matches_astro_only.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#matches_astro_only.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: flags
+    '@id': '#matches_astro_only.flags'
+    datatype: int
+    description: flags
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: matches_astro_photo
+  '@id': '#matches_astro_photo'
+  description: Counterpart associations between Gaia and VHS, as well as derived values from the cross-match process such as match probability and contamination flux.
+  columns:
+  - name: source_id
+    '@id': '#matches_astro_photo.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID.
+    mysql:datatype: BIGINT
+  - name: gaia_designation
+    '@id': '#matches_astro_photo.gaia_designation'
+    datatype: string
+    description: The Gaia DR3 object full designation.
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#matches_astro_photo.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#matches_astro_photo.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#matches_astro_photo.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: FLOAT
+  - name: g
+    '@id': '#matches_astro_photo.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: FLOAT
+  - name: rp
+    '@id': '#matches_astro_photo.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: FLOAT
+  - name: sourceid
+    '@id': '#matches_astro_photo.sourceid'
+    datatype: long
+    description: VHS SourceID.
+    mysql:datatype: BIGINT
+  - name: vhs_ra
+    '@id': '#matches_astro_photo.vhs_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the VHS catalogue.
+    mysql:datatype: DOUBLE
+  - name: vhs_dec
+    '@id': '#matches_astro_photo.vhs_dec'
+    datatype: double
+    description: VHS Declination.
+    mysql:datatype: DOUBLE
+  - name: y
+    '@id': '#matches_astro_photo.y'
+    datatype: float
+    description: Y magnitude from VHS.
+    mysql:datatype: FLOAT
+  - name: j
+    '@id': '#matches_astro_photo.j'
+    datatype: float
+    description: J magnitude from VHS.
+    mysql:datatype: FLOAT
+  - name: h
+    '@id': '#matches_astro_photo.h'
+    datatype: float
+    description: H magnitude from VHS.
+    mysql:datatype: FLOAT
+  - name: k
+    '@id': '#matches_astro_photo.k'
+    datatype: float
+    description: K magnitude from VHS.
+    mysql:datatype: FLOAT
+  - name: match_p
+    '@id': '#matches_astro_photo.match_p'
+    datatype: double
+    description: Overall probability that the Gaia DR3 and VHS sources are detections of the same object, as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: separation
+    '@id': '#matches_astro_photo.separation'
+    datatype: double
+    description: On-sky distance between the two detections, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: eta
+    '@id': '#matches_astro_photo.eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of Gaia DR3-VHS match, as described by equation
+      37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: xi
+    '@id': '#matches_astro_photo.xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of Gaia DR3-VHS match, as described by equation
+      38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#matches_astro_photo.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: vhs_avg_cont
+    '@id': '#matches_astro_photo.vhs_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated VHS PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f1
+    '@id': '#matches_astro_photo.gaia_cont_f1'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 1% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f10
+    '@id': '#matches_astro_photo.gaia_cont_f10'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 10% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: vhs_cont_f1
+    '@id': '#matches_astro_photo.vhs_cont_f1'
+    datatype: double
+    description: Probability of VHS source having contaminant of at least 1% relative flux given its separation
+      from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: vhs_cont_f10
+    '@id': '#matches_astro_photo.vhs_cont_f10'
+    datatype: double
+    description: Probability of VHS source having contaminant of at least 10% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: vhs_fit_sig
+    '@id': '#matches_astro_photo.vhs_fit_sig'
+    datatype: double
+    description: Re-derived VHS astrometric uncertainty, based on ensemble neighbour separations as a
+      function of magnitude and quoted astrometric precision.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#matches_astro_photo.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#matches_astro_photo.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: flags
+    '@id': '#matches_astro_photo.flags'
+    datatype: int
+    description: flags
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: vhs_nonmatches_astro_only
+  '@id': '#vhs_nonmatches_astro_only'
+  description: Objects in VHS with no counterpart in the Gaia DR3 catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: sourceid
+    '@id': '#vhs_nonmatches_astro_only.sourceid'
+    datatype: long
+    description: VHS sourceID
+    mysql:datatype: BIGINT
+  - name: vhs_ra
+    '@id': '#vhs_nonmatches_astro_only.vhs_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the VHS catalogue.
+    mysql:datatype: DOUBLE
+  - name: vhs_dec
+    '@id': '#vhs_nonmatches_astro_only.vhs_dec'
+    datatype: double
+    description: VHS Declination.
+    mysql:datatype: DOUBLE
+  - name: y
+    '@id': '#vhs_nonmatches_astro_only.y'
+    datatype: float
+    description: Y magnitude from VHS.
+    mysql:datatype: float
+  - name: j
+    '@id': '#vhs_nonmatches_astro_only.j'
+    datatype: float
+    description: J magnitude from VHS.
+    mysql:datatype: float
+  - name: h
+    '@id': '#vhs_nonmatches_astro_only.h'
+    datatype: float
+    description: H magnitude from VHS.
+    mysql:datatype: float
+  - name: k
+    '@id': '#vhs_nonmatches_astro_only.k'
+    datatype: float
+    description: K magnitude from VHS.
+    mysql:datatype: float
+  - name: match_p
+    '@id': '#vhs_nonmatches_astro_only.match_p'
+    datatype: double
+    description: Overall probability that the VHS source does not have a corresponding Gaia DR3 detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#vhs_nonmatches_astro_only.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched Gaia object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#vhs_nonmatches_astro_only.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the VHS object and the nearest non-matched
+      Gaia source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#vhs_nonmatches_astro_only.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the VHS object and the nearest non-matched
+      Gaia source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: vhs_avg_cont
+    '@id': '#vhs_nonmatches_astro_only.vhs_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated VHS PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: vhs_fit_sig
+    '@id': '#vhs_nonmatches_astro_only.vhs_fit_sig'
+    datatype: double
+    description: Re-derived VHS astrometric uncertainty, based on ensemble neighbour separations as a
+      function of magnitude and quoted astrometric precision.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#vhs_nonmatches_astro_only.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#vhs_nonmatches_astro_only.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: vhs_nonmatches_astro_photo
+  '@id': '#vhs_nonmatches_astro_photo'
+  description: Objects in VHS with no counterpart in the Gaia DR3 catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: sourceid
+    '@id': '#vhs_nonmatches_astro_photo.sourceid'
+    datatype: long
+    description: VHS sourceID
+    mysql:datatype: BIGINT
+  - name: vhs_ra
+    '@id': '#vhs_nonmatches_astro_photo.vhs_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the VHS catalogue.
+    mysql:datatype: DOUBLE
+  - name: vhs_dec
+    '@id': '#vhs_nonmatches_astro_photo.vhs_dec'
+    datatype: double
+    description: VHS Declination.
+    mysql:datatype: DOUBLE
+  - name: y
+    '@id': '#vhs_nonmatches_astro_photo.y'
+    datatype: float
+    description: Y magnitude from VHS.
+    mysql:datatype: float
+  - name: j
+    '@id': '#vhs_nonmatches_astro_photo.j'
+    datatype: float
+    description: J magnitude from VHS.
+    mysql:datatype: float
+  - name: h
+    '@id': '#vhs_nonmatches_astro_photo.h'
+    datatype: float
+    description: H magnitude from VHS.
+    mysql:datatype: float
+  - name: k
+    '@id': '#vhs_nonmatches_astro_photo.k'
+    datatype: float
+    description: K magnitude from VHS.
+    mysql:datatype: float
+  - name: match_p
+    '@id': '#vhs_nonmatches_astro_photo.match_p'
+    datatype: double
+    description: Overall probability that the VHS source does not have a corresponding Gaia DR3 detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#vhs_nonmatches_astro_photo.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched Gaia object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#vhs_nonmatches_astro_photo.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the VHS object and the nearest non-matched
+      Gaia source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#vhs_nonmatches_astro_photo.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the VHS object and the nearest non-matched
+      Gaia source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: vhs_avg_cont
+    '@id': '#vhs_nonmatches_astro_photo.vhs_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated VHS PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: vhs_fit_sig
+    '@id': '#vhs_nonmatches_astro_photo.vhs_fit_sig'
+    datatype: double
+    description: Re-derived VHS astrometric uncertainty, based on ensemble neighbour separations as a
+      function of magnitude and quoted astrometric precision.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#vhs_nonmatches_astro_photo.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#vhs_nonmatches_astro_photo.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL

@@ -1,0 +1,453 @@
+name: virac2
+'@id': '#virac2'
+description: Database virac2
+tables:
+- name: virac2_source
+  '@id': '#virac2_source'
+  description: virac2 source table
+  columns:
+  - name: sourceid
+    '@id': '#virac2_source.sourceid'
+    datatype: long
+    description: sourceid
+    mysql:datatype: BIGINT
+  - name: astfit_epochs
+    '@id': '#virac2_source.astfit_epochs'
+    datatype: short
+    description: astfit_epochs
+    mysql:datatype: SMALLINT
+  - name: astfit_params
+    '@id': '#virac2_source.astfit_params'
+    datatype: short
+    description: astfit_params
+    mysql:datatype: SMALLINT
+  - name: duplicate
+    '@id': '#virac2_source.duplicate'
+    datatype: short
+    description: duplicate
+    mysql:datatype: SMALLINT
+  - name: ref_epoch
+    '@id': '#virac2_source.ref_epoch'
+    datatype: double
+    description: ref_epoch
+    mysql:datatype: DOUBLE
+  - name: ra
+    '@id': '#virac2_source.ra'
+    datatype: double
+    description: ra_
+    mysql:datatype: DOUBLE
+  - name: ra_error
+    '@id': '#virac2_source.ra_error'
+    datatype: double
+    description: ra_error
+    mysql:datatype: DOUBLE
+  - name: dec
+    '@id': '#virac2_source.dec'
+    datatype: double
+    description: dec
+    mysql:datatype: DOUBLE
+  - name: dec_error
+    '@id': '#virac2_source.dec_error'
+    datatype: double
+    description: dec_error
+    mysql:datatype: DOUBLE
+  - name: parallax
+    '@id': '#virac2_source.parallax'
+    datatype: double
+    description: parallax
+    mysql:datatype: DOUBLE
+  - name: parallax_error
+    '@id': '#virac2_source.parallax_error'
+    datatype: double
+    description: parallax_error
+    mysql:datatype: DOUBLE
+  - name: pmra
+    '@id': '#virac2_source.pmra'
+    datatype: double
+    description: pmra
+    mysql:datatype: DOUBLE
+  - name: pmra_error
+    '@id': '#virac2_source.pmra_error'
+    datatype: double
+    description: pmra_error
+    mysql:datatype: DOUBLE
+  - name: pmde
+    '@id': '#virac2_source.pmde'
+    datatype: double
+    description: pmde
+    mysql:datatype: DOUBLE
+  - name: pmde_error
+    '@id': '#virac2_source.pmde_error'
+    datatype: double
+    description: pmde_error
+    mysql:datatype: DOUBLE
+  - name: ra_dec_corr
+    '@id': '#virac2_source.ra_dec_corr'
+    datatype: float
+    description: ra_dec_corr
+    mysql:datatype: FLOAT
+  - name: ra_parallax_corr
+    '@id': '#virac2_source.ra_parallax_corr'
+    datatype: float
+    description: ra_parallax_corr
+    mysql:datatype: FLOAT
+  - name: ra_pmra_corr
+    '@id': '#virac2_source.ra_pmra_corr'
+    datatype: float
+    description: ra_pmra_corr
+    mysql:datatype: FLOAT
+  - name: ra_pmde_corr
+    '@id': '#virac2_source.ra_pmde_corr'
+    datatype: float
+    description: ra_pmde_corr
+    mysql:datatype: FLOAT
+  - name: dec_parallax_corr
+    '@id': '#virac2_source.dec_parallax_corr'
+    datatype: float
+    description: dec_parallax_corr
+    mysql:datatype: FLOAT
+  - name: dec_pmra_corr
+    '@id': '#virac2_source.dec_pmra_corr'
+    datatype: float
+    description: dec_pmra_corr
+    mysql:datatype: FLOAT
+  - name: dec_pmde_corr
+    '@id': '#virac2_source.dec_pmde_corr'
+    datatype: float
+    description: dec_pmde_corr
+    mysql:datatype: FLOAT
+  - name: parallax_pmra_corr
+    '@id': '#virac2_source.parallax_pmra_corr'
+    datatype: float
+    description: parallax_pmra_corr
+    mysql:datatype: FLOAT
+  - name: parallax_pmde_corr
+    '@id': '#virac2_source.parallax_pmde_corr'
+    datatype: float
+    description: parallax_pmde_corr
+    mysql:datatype: FLOAT
+  - name: pmra_pmde_corr
+    '@id': '#virac2_source.pmra_pmde_corr'
+    datatype: float
+    description: pmra_pmde_corr
+    mysql:datatype: FLOAT
+  - name: chisq
+    '@id': '#virac2_source.chisq'
+    datatype: float
+    description: chisq
+    mysql:datatype: FLOAT
+  - name: uwe
+    '@id': '#virac2_source.uwe'
+    datatype: float
+    description: uwe
+    mysql:datatype: FLOAT
+  - name: phot_z_mean_mag
+    '@id': '#virac2_source.phot_z_mean_mag'
+    datatype: float
+    description: phot_z_mean_mag
+    mysql:datatype: FLOAT
+  - name: phot_z_std_mag
+    '@id': '#virac2_source.phot_z_std_mag'
+    datatype: float
+    description: phot_z_std_mag
+    mysql:datatype: FLOAT
+  - name: phot_z_n_epochs
+    '@id': '#virac2_source.phot_z_n_epochs'
+    datatype: short
+    description: phot_z_n_epochs
+    mysql:datatype: SMALLINT
+  - name: z_n_obs
+    '@id': '#virac2_source.z_n_obs'
+    datatype: short
+    description: z_n_obs
+    mysql:datatype: SMALLINT
+  - name: z_n_det
+    '@id': '#virac2_source.z_n_det'
+    datatype: short
+    description: z_n_det
+    mysql:datatype: SMALLINT
+  - name: z_n_amb
+    '@id': '#virac2_source.z_n_amb'
+    datatype: short
+    description: z_n_amb
+    mysql:datatype: SMALLINT
+  - name: phot_y_mean_mag
+    '@id': '#virac2_source.phot_y_mean_mag'
+    datatype: float
+    description: phot_y_mean_mag
+    mysql:datatype: FLOAT
+  - name: phot_y_std_mag
+    '@id': '#virac2_source.phot_y_std_mag'
+    datatype: float
+    description: phot_y_std_mag
+    mysql:datatype: FLOAT
+  - name: phot_y_n_epochs
+    '@id': '#virac2_source.phot_y_n_epochs'
+    datatype: short
+    description: phot_y_n_epochs
+    mysql:datatype: SMALLINT
+  - name: y_n_obs
+    '@id': '#virac2_source.y_n_obs'
+    datatype: short
+    description: y_n_obs
+    mysql:datatype: SMALLINT
+  - name: y_n_det
+    '@id': '#virac2_source.y_n_det'
+    datatype: short
+    description: y_n_det
+    mysql:datatype: SMALLINT
+  - name: y_n_amb
+    '@id': '#virac2_source.y_n_amb'
+    datatype: short
+    description: y_n_amb
+    mysql:datatype: SMALLINT
+  - name: phot_j_mean_mag
+    '@id': '#virac2_source.phot_j_mean_mag'
+    datatype: float
+    description: phot_j_mean_mag
+    mysql:datatype: FLOAT
+  - name: phot_j_std_mag
+    '@id': '#virac2_source.phot_j_std_mag'
+    datatype: float
+    description: phot_j_std_mag
+    mysql:datatype: FLOAT
+  - name: phot_j_n_epochs
+    '@id': '#virac2_source.phot_j_n_epochs'
+    datatype: short
+    description: phot_j_n_epochs
+    mysql:datatype: SMALLINT
+  - name: j_n_obs
+    '@id': '#virac2_source.j_n_obs'
+    datatype: short
+    description: j_n_obs
+    mysql:datatype: SMALLINT
+  - name: j_n_det
+    '@id': '#virac2_source.j_n_det'
+    datatype: short
+    description: j_n_det
+    mysql:datatype: SMALLINT
+  - name: j_n_amb
+    '@id': '#virac2_source.j_n_amb'
+    datatype: short
+    description: j_n_amb
+    mysql:datatype: SMALLINT
+  - name: phot_h_mean_mag
+    '@id': '#virac2_source.phot_h_mean_mag'
+    datatype: float
+    description: phot_h_mean_mag
+    mysql:datatype: FLOAT
+  - name: phot_h_std_mag
+    '@id': '#virac2_source.phot_h_std_mag'
+    datatype: float
+    description: phot_h_std_mag
+    mysql:datatype: FLOAT
+  - name: phot_h_n_epochs
+    '@id': '#virac2_source.phot_h_n_epochs'
+    datatype: short
+    description: phot_h_n_epochs
+    mysql:datatype: SMALLINT
+  - name: h_n_obs
+    '@id': '#virac2_source.h_n_obs'
+    datatype: short
+    description: h_n_obs
+    mysql:datatype: SMALLINT
+  - name: h_n_det
+    '@id': '#virac2_source.h_n_det'
+    datatype: short
+    description: h_n_det
+    mysql:datatype: SMALLINT
+  - name: h_n_amb
+    '@id': '#virac2_source.h_n_amb'
+    datatype: short
+    description: h_n_amb
+    mysql:datatype: SMALLINT
+  - name: phot_ks_mean_mag
+    '@id': '#virac2_source.phot_ks_mean_mag'
+    datatype: float
+    description: phot_ks_mean_mag
+    mysql:datatype: FLOAT
+  - name: phot_ks_std_mag
+    '@id': '#virac2_source.phot_ks_std_mag'
+    datatype: float
+    description: phot_ks_std_mag
+    mysql:datatype: FLOAT
+  - name: phot_ks_n_epochs
+    '@id': '#virac2_source.phot_ks_n_epochs'
+    datatype: short
+    description: phot_ks_n_epochs
+    mysql:datatype: SMALLINT
+  - name: ks_n_obs
+    '@id': '#virac2_source.ks_n_obs'
+    datatype: short
+    description: ks_n_obs
+    mysql:datatype: SMALLINT
+  - name: ks_n_det
+    '@id': '#virac2_source.ks_n_det'
+    datatype: short
+    description: ks_n_det
+    mysql:datatype: SMALLINT
+  - name: ks_n_amb
+    '@id': '#virac2_source.ks_n_amb'
+    datatype: short
+    description: ks_n_amb
+    mysql:datatype: SMALLINT
+  - name: ks_first_epoch
+    '@id': '#virac2_source.ks_first_epoch'
+    datatype: double
+    description: ks_first_epoch
+    mysql:datatype: DOUBLE
+  - name: ks_last_epoch
+    '@id': '#virac2_source.ks_last_epoch'
+    datatype: double
+    description: ks_last_epoch
+    mysql:datatype: DOUBLE
+  - name: ks_skew
+    '@id': '#virac2_source.ks_skew'
+    datatype: float
+    description: ks_skew
+    mysql:datatype: FLOAT
+  - name: ks_p0
+    '@id': '#virac2_source.ks_p0'
+    datatype: float
+    description: ks_p0
+    mysql:datatype: FLOAT
+  - name: ks_p1
+    '@id': '#virac2_source.ks_p1'
+    datatype: float
+    description: ks_p1
+    mysql:datatype: FLOAT
+  - name: ks_p2
+    '@id': '#virac2_source.ks_p2'
+    datatype: float
+    description: ks_p2
+    mysql:datatype: FLOAT
+  - name: ks_p4
+    '@id': '#virac2_source.ks_p4'
+    datatype: float
+    description: ks_p4
+    mysql:datatype: FLOAT
+  - name: ks_p5
+    '@id': '#virac2_source.ks_p5'
+    datatype: float
+    description: ks_p5
+    mysql:datatype: FLOAT
+  - name: ks_p8
+    '@id': '#virac2_source.ks_p8'
+    datatype: float
+    description: ks_p8
+    mysql:datatype: FLOAT
+  - name: ks_p16
+    '@id': '#virac2_source.ks_p16'
+    datatype: float
+    description: ks_p16
+    mysql:datatype: FLOAT
+  - name: ks_p25
+    '@id': '#virac2_source.ks_p25'
+    datatype: float
+    description: ks_p25
+    mysql:datatype: FLOAT
+  - name: ks_p32
+    '@id': '#virac2_source.ks_p32'
+    datatype: float
+    description: ks_p32
+    mysql:datatype: FLOAT
+  - name: ks_p50
+    '@id': '#virac2_source.ks_p50'
+    datatype: float
+    description: ks_p50
+    mysql:datatype: FLOAT
+  - name: ks_p68
+    '@id': '#virac2_source.ks_p68'
+    datatype: float
+    description: ks_p68
+    mysql:datatype: FLOAT
+  - name: ks_p75
+    '@id': '#virac2_source.ks_p75'
+    datatype: float
+    description: ks_p75
+    mysql:datatype: FLOAT
+  - name: ks_p84
+    '@id': '#virac2_source.ks_p84'
+    datatype: float
+    description: ks_p84
+    mysql:datatype: FLOAT
+  - name: ks_p92
+    '@id': '#virac2_source.ks_p92'
+    datatype: float
+    description: ks_p92
+    mysql:datatype: FLOAT
+  - name: ks_p95
+    '@id': '#virac2_source.ks_p95'
+    datatype: float
+    description: ks_p95
+    mysql:datatype: FLOAT
+  - name: ks_p96
+    '@id': '#virac2_source.ks_p96'
+    datatype: float
+    description: ks_p96
+    mysql:datatype: FLOAT
+  - name: ks_p98
+    '@id': '#virac2_source.ks_p98'
+    datatype: float
+    description: ks_p98
+    mysql:datatype: FLOAT
+  - name: ks_p99
+    '@id': '#virac2_source.ks_p99'
+    datatype: float
+    description: ks_p99
+    mysql:datatype: FLOAT
+  - name: ks_p100
+    '@id': '#virac2_source.ks_p100'
+    datatype: float
+    description: ks_p100
+    mysql:datatype: FLOAT
+  - name: ks_mad
+    '@id': '#virac2_source.ks_mad'
+    datatype: float
+    description: ks_mad
+    mysql:datatype: FLOAT
+  - name: ks_med_err
+    '@id': '#virac2_source.ks_med_err'
+    datatype: float
+    description: ks_med_err
+    mysql:datatype: FLOAT
+  - name: ks_Stetson_I
+    '@id': '#virac2_source.ks_Stetson_I'
+    datatype: double
+    description: ks_Stetson_I
+    mysql:datatype: DOUBLE
+  - name: ks_Stetson_J
+    '@id': '#virac2_source.ks_Stetson_J'
+    datatype: double
+    description: ks_Stetson_J
+    mysql:datatype: DOUBLE
+  - name: ks_Stetson_K
+    '@id': '#virac2_source.ks_Stetson_K'
+    datatype: double
+    description: ks_Stetson_K
+    mysql:datatype: DOUBLE
+  - name: ks_Stetson_group_count
+    '@id': '#virac2_source.ks_Stetson_group_count'
+    datatype: int
+    description: ks_Stetson_group_count
+    mysql:datatype: INT
+  - name: ks_eta
+    '@id': '#virac2_source.ks_eta'
+    datatype: double
+    description: ks_eta
+    mysql:datatype: DOUBLE
+  - name: ks_eta_f
+    '@id': '#virac2_source.ks_eta_f'
+    datatype: double
+    description: ks_eta_f
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#virac2_source.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#virac2_source.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL

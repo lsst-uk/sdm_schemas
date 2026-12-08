@@ -1,0 +1,802 @@
+name: gaiadr3
+'@id': '#gaiadr3'
+description: Database gaiadr3
+tables:
+- name: as1_gaiaids
+  '@id': '#as1_gaiaids'
+  description: AS1 list of IDs for verification tests
+  columns:
+  - name: source_id
+    '@id': '#as1_gaiaids.source_id'
+    datatype: long
+    description: source_id
+    mysql:datatype: BIGINT NOT NULL
+- name: gaia_source
+  '@id': '#gaia_source'
+  description: Gaia DR3 gaia_source table
+  columns:
+  - name: solution_id
+    '@id': '#gaia_source.solution_id'
+    datatype: long
+    description: solution_id
+    mysql:datatype: BIGINT
+  - name: designation
+    '@id': '#gaia_source.designation'
+    datatype: string
+    description: designation
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: source_id
+    '@id': '#gaia_source.source_id'
+    datatype: long
+    description: source_id
+    mysql:datatype: BIGINT
+  - name: random_index
+    '@id': '#gaia_source.random_index'
+    datatype: long
+    description: random_index
+    mysql:datatype: BIGINT
+  - name: ref_epoch
+    '@id': '#gaia_source.ref_epoch'
+    datatype: float
+    description: ref_epoch
+    mysql:datatype: FLOAT
+  - name: ra
+    '@id': '#gaia_source.ra'
+    datatype: double
+    description: ra_
+    mysql:datatype: DOUBLE
+  - name: ra_error
+    '@id': '#gaia_source.ra_error'
+    datatype: float
+    description: ra_error
+    mysql:datatype: FLOAT
+  - name: dec
+    '@id': '#gaia_source.dec'
+    datatype: double
+    description: dec
+    mysql:datatype: DOUBLE
+  - name: dec_error
+    '@id': '#gaia_source.dec_error'
+    datatype: float
+    description: dec_error
+    mysql:datatype: FLOAT
+  - name: parallax
+    '@id': '#gaia_source.parallax'
+    datatype: double
+    description: parallax
+    mysql:datatype: DOUBLE
+  - name: parallax_error
+    '@id': '#gaia_source.parallax_error'
+    datatype: float
+    description: parallax_error
+    mysql:datatype: FLOAT
+  - name: parallax_over_error
+    '@id': '#gaia_source.parallax_over_error'
+    datatype: float
+    description: parallax_over_error
+    mysql:datatype: FLOAT
+  - name: pm
+    '@id': '#gaia_source.pm'
+    datatype: float
+    description: pm_
+    mysql:datatype: FLOAT
+  - name: pmra
+    '@id': '#gaia_source.pmra'
+    datatype: double
+    description: pmra
+    mysql:datatype: DOUBLE
+  - name: pmra_error
+    '@id': '#gaia_source.pmra_error'
+    datatype: float
+    description: pmra_error
+    mysql:datatype: FLOAT
+  - name: pmdec
+    '@id': '#gaia_source.pmdec'
+    datatype: double
+    description: pmdec
+    mysql:datatype: DOUBLE
+  - name: pmdec_error
+    '@id': '#gaia_source.pmdec_error'
+    datatype: float
+    description: pmdec_error
+    mysql:datatype: FLOAT
+  - name: ra_dec_corr
+    '@id': '#gaia_source.ra_dec_corr'
+    datatype: float
+    description: ra_dec_corr
+    mysql:datatype: FLOAT
+  - name: ra_parallax_corr
+    '@id': '#gaia_source.ra_parallax_corr'
+    datatype: float
+    description: ra_parallax_corr
+    mysql:datatype: FLOAT
+  - name: ra_pmra_corr
+    '@id': '#gaia_source.ra_pmra_corr'
+    datatype: float
+    description: ra_pmra_corr
+    mysql:datatype: FLOAT
+  - name: ra_pmdec_corr
+    '@id': '#gaia_source.ra_pmdec_corr'
+    datatype: float
+    description: ra_pmdec_corr
+    mysql:datatype: FLOAT
+  - name: dec_parallax_corr
+    '@id': '#gaia_source.dec_parallax_corr'
+    datatype: float
+    description: dec_parallax_corr
+    mysql:datatype: FLOAT
+  - name: dec_pmra_corr
+    '@id': '#gaia_source.dec_pmra_corr'
+    datatype: float
+    description: dec_pmra_corr
+    mysql:datatype: FLOAT
+  - name: dec_pmdec_corr
+    '@id': '#gaia_source.dec_pmdec_corr'
+    datatype: float
+    description: dec_pmdec_corr
+    mysql:datatype: FLOAT
+  - name: parallax_pmra_corr
+    '@id': '#gaia_source.parallax_pmra_corr'
+    datatype: float
+    description: parallax_pmra_corr
+    mysql:datatype: FLOAT
+  - name: parallax_pmdec_corr
+    '@id': '#gaia_source.parallax_pmdec_corr'
+    datatype: float
+    description: parallax_pmdec_corr
+    mysql:datatype: FLOAT
+  - name: pmra_pmdec_corr
+    '@id': '#gaia_source.pmra_pmdec_corr'
+    datatype: float
+    description: pmra_pmdec_corr
+    mysql:datatype: FLOAT
+  - name: astrometric_n_obs_al
+    '@id': '#gaia_source.astrometric_n_obs_al'
+    datatype: short
+    description: astrometric_n_obs_al
+    mysql:datatype: SMALLINT
+  - name: astrometric_n_obs_ac
+    '@id': '#gaia_source.astrometric_n_obs_ac'
+    datatype: short
+    description: astrometric_n_obs_ac
+    mysql:datatype: SMALLINT
+  - name: astrometric_n_good_obs_al
+    '@id': '#gaia_source.astrometric_n_good_obs_al'
+    datatype: short
+    description: astrometric_n_good_obs_al
+    mysql:datatype: SMALLINT
+  - name: astrometric_n_bad_obs_al
+    '@id': '#gaia_source.astrometric_n_bad_obs_al'
+    datatype: short
+    description: astrometric_n_bad_obs_al
+    mysql:datatype: SMALLINT
+  - name: astrometric_gof_al
+    '@id': '#gaia_source.astrometric_gof_al'
+    datatype: float
+    description: astrometric_gof_al
+    mysql:datatype: FLOAT
+  - name: astrometric_chi2_al
+    '@id': '#gaia_source.astrometric_chi2_al'
+    datatype: float
+    description: astrometric_chi2_al
+    mysql:datatype: FLOAT
+  - name: astrometric_excess_noise
+    '@id': '#gaia_source.astrometric_excess_noise'
+    datatype: float
+    description: astrometric_excess_noise
+    mysql:datatype: FLOAT
+  - name: astrometric_excess_noise_sig
+    '@id': '#gaia_source.astrometric_excess_noise_sig'
+    datatype: float
+    description: astrometric_excess_noise_sig
+    mysql:datatype: FLOAT
+  - name: astrometric_params_solved
+    '@id': '#gaia_source.astrometric_params_solved'
+    datatype: byte
+    description: astrometric_params_solved
+    mysql:datatype: TINYINT
+  - name: astrometric_primary_flag
+    '@id': '#gaia_source.astrometric_primary_flag'
+    datatype: byte
+    description: astrometric_primary_flag
+    mysql:datatype: TINYINT
+  - name: nu_eff_used_in_astrometry
+    '@id': '#gaia_source.nu_eff_used_in_astrometry'
+    datatype: float
+    description: nu_eff_used_in_astrometry
+    mysql:datatype: FLOAT
+  - name: pseudocolour
+    '@id': '#gaia_source.pseudocolour'
+    datatype: float
+    description: pseudocolour
+    mysql:datatype: FLOAT
+  - name: pseudocolour_error
+    '@id': '#gaia_source.pseudocolour_error'
+    datatype: float
+    description: pseudocolour_error
+    mysql:datatype: FLOAT
+  - name: ra_pseudocolour_corr
+    '@id': '#gaia_source.ra_pseudocolour_corr'
+    datatype: float
+    description: ra_pseudocolour_corr
+    mysql:datatype: FLOAT
+  - name: dec_pseudocolour_corr
+    '@id': '#gaia_source.dec_pseudocolour_corr'
+    datatype: float
+    description: dec_pseudocolour_corr
+    mysql:datatype: FLOAT
+  - name: parallax_pseudocolour_corr
+    '@id': '#gaia_source.parallax_pseudocolour_corr'
+    datatype: float
+    description: parallax_pseudocolour_corr
+    mysql:datatype: FLOAT
+  - name: pmra_pseudocolour_corr
+    '@id': '#gaia_source.pmra_pseudocolour_corr'
+    datatype: float
+    description: pmra_pseudocolour_corr
+    mysql:datatype: FLOAT
+  - name: pmdec_pseudocolour_corr
+    '@id': '#gaia_source.pmdec_pseudocolour_corr'
+    datatype: float
+    description: pmdec_pseudocolour_corr
+    mysql:datatype: FLOAT
+  - name: astrometric_matched_transits
+    '@id': '#gaia_source.astrometric_matched_transits'
+    datatype: short
+    description: astrometric_matched_transits
+    mysql:datatype: SMALLINT
+  - name: visibility_periods_used
+    '@id': '#gaia_source.visibility_periods_used'
+    datatype: short
+    description: visibility_periods_used
+    mysql:datatype: SMALLINT
+  - name: astrometric_sigma5d_max
+    '@id': '#gaia_source.astrometric_sigma5d_max'
+    datatype: float
+    description: astrometric_sigma5d_max
+    mysql:datatype: FLOAT
+  - name: matched_transits
+    '@id': '#gaia_source.matched_transits'
+    datatype: short
+    description: matched_transits
+    mysql:datatype: SMALLINT
+  - name: new_matched_transits
+    '@id': '#gaia_source.new_matched_transits'
+    datatype: short
+    description: new_matched_transits
+    mysql:datatype: SMALLINT
+  - name: matched_transits_removed
+    '@id': '#gaia_source.matched_transits_removed'
+    datatype: short
+    description: matched_transits_removed
+    mysql:datatype: SMALLINT
+  - name: ipd_gof_harmonic_amplitude
+    '@id': '#gaia_source.ipd_gof_harmonic_amplitude'
+    datatype: float
+    description: ipd_gof_harmonic_amplitude
+    mysql:datatype: FLOAT
+  - name: ipd_gof_harmonic_phase
+    '@id': '#gaia_source.ipd_gof_harmonic_phase'
+    datatype: float
+    description: ipd_gof_harmonic_phase
+    mysql:datatype: FLOAT
+  - name: ipd_frac_multi_peak
+    '@id': '#gaia_source.ipd_frac_multi_peak'
+    datatype: byte
+    description: ipd_frac_multi_peak
+    mysql:datatype: TINYINT
+  - name: ipd_frac_odd_win
+    '@id': '#gaia_source.ipd_frac_odd_win'
+    datatype: byte
+    description: ipd_frac_odd_win
+    mysql:datatype: TINYINT
+  - name: ruwe
+    '@id': '#gaia_source.ruwe'
+    datatype: float
+    description: ruwe
+    mysql:datatype: FLOAT
+  - name: scan_direction_strength_k1
+    '@id': '#gaia_source.scan_direction_strength_k1'
+    datatype: float
+    description: scan_direction_strength_k1
+    mysql:datatype: FLOAT
+  - name: scan_direction_strength_k2
+    '@id': '#gaia_source.scan_direction_strength_k2'
+    datatype: float
+    description: scan_direction_strength_k2
+    mysql:datatype: FLOAT
+  - name: scan_direction_strength_k3
+    '@id': '#gaia_source.scan_direction_strength_k3'
+    datatype: float
+    description: scan_direction_strength_k3
+    mysql:datatype: FLOAT
+  - name: scan_direction_strength_k4
+    '@id': '#gaia_source.scan_direction_strength_k4'
+    datatype: float
+    description: scan_direction_strength_k4
+    mysql:datatype: FLOAT
+  - name: scan_direction_mean_k1
+    '@id': '#gaia_source.scan_direction_mean_k1'
+    datatype: float
+    description: scan_direction_mean_k1
+    mysql:datatype: FLOAT
+  - name: scan_direction_mean_k2
+    '@id': '#gaia_source.scan_direction_mean_k2'
+    datatype: float
+    description: scan_direction_mean_k2
+    mysql:datatype: FLOAT
+  - name: scan_direction_mean_k3
+    '@id': '#gaia_source.scan_direction_mean_k3'
+    datatype: float
+    description: scan_direction_mean_k3
+    mysql:datatype: FLOAT
+  - name: scan_direction_mean_k4
+    '@id': '#gaia_source.scan_direction_mean_k4'
+    datatype: float
+    description: scan_direction_mean_k4
+    mysql:datatype: FLOAT
+  - name: duplicated_source
+    '@id': '#gaia_source.duplicated_source'
+    datatype: byte
+    description: duplicated_source
+    mysql:datatype: TINYINT
+  - name: phot_g_n_obs
+    '@id': '#gaia_source.phot_g_n_obs'
+    datatype: short
+    description: phot_g_n_obs
+    mysql:datatype: SMALLINT
+  - name: phot_g_mean_flux
+    '@id': '#gaia_source.phot_g_mean_flux'
+    datatype: double
+    description: phot_g_mean_flux
+    mysql:datatype: DOUBLE
+  - name: phot_g_mean_flux_error
+    '@id': '#gaia_source.phot_g_mean_flux_error'
+    datatype: float
+    description: phot_g_mean_flux_error
+    mysql:datatype: FLOAT
+  - name: phot_g_mean_flux_over_error
+    '@id': '#gaia_source.phot_g_mean_flux_over_error'
+    datatype: float
+    description: phot_g_mean_flux_over_error
+    mysql:datatype: FLOAT
+  - name: phot_g_mean_mag
+    '@id': '#gaia_source.phot_g_mean_mag'
+    datatype: float
+    description: phot_g_mean_mag
+    mysql:datatype: FLOAT
+  - name: phot_bp_n_obs
+    '@id': '#gaia_source.phot_bp_n_obs'
+    datatype: short
+    description: phot_bp_n_obs
+    mysql:datatype: SMALLINT
+  - name: phot_bp_mean_flux
+    '@id': '#gaia_source.phot_bp_mean_flux'
+    datatype: double
+    description: phot_bp_mean_flux
+    mysql:datatype: DOUBLE
+  - name: phot_bp_mean_flux_error
+    '@id': '#gaia_source.phot_bp_mean_flux_error'
+    datatype: float
+    description: phot_bp_mean_flux_error
+    mysql:datatype: FLOAT
+  - name: phot_bp_mean_flux_over_error
+    '@id': '#gaia_source.phot_bp_mean_flux_over_error'
+    datatype: float
+    description: phot_bp_mean_flux_over_error
+    mysql:datatype: FLOAT
+  - name: phot_bp_mean_mag
+    '@id': '#gaia_source.phot_bp_mean_mag'
+    datatype: float
+    description: phot_bp_mean_mag
+    mysql:datatype: FLOAT
+  - name: phot_rp_n_obs
+    '@id': '#gaia_source.phot_rp_n_obs'
+    datatype: short
+    description: phot_rp_n_obs
+    mysql:datatype: SMALLINT
+  - name: phot_rp_mean_flux
+    '@id': '#gaia_source.phot_rp_mean_flux'
+    datatype: double
+    description: phot_rp_mean_flux
+    mysql:datatype: DOUBLE
+  - name: phot_rp_mean_flux_error
+    '@id': '#gaia_source.phot_rp_mean_flux_error'
+    datatype: float
+    description: phot_rp_mean_flux_error
+    mysql:datatype: FLOAT
+  - name: phot_rp_mean_flux_over_error
+    '@id': '#gaia_source.phot_rp_mean_flux_over_error'
+    datatype: float
+    description: phot_rp_mean_flux_over_error
+    mysql:datatype: FLOAT
+  - name: phot_rp_mean_mag
+    '@id': '#gaia_source.phot_rp_mean_mag'
+    datatype: float
+    description: phot_rp_mean_mag
+    mysql:datatype: FLOAT
+  - name: phot_bp_rp_excess_factor
+    '@id': '#gaia_source.phot_bp_rp_excess_factor'
+    datatype: float
+    description: phot_bp_rp_excess_factor
+    mysql:datatype: FLOAT
+  - name: phot_bp_n_contaminated_transits
+    '@id': '#gaia_source.phot_bp_n_contaminated_transits'
+    datatype: short
+    description: phot_bp_n_contaminated_transits
+    mysql:datatype: SMALLINT
+  - name: phot_bp_n_blended_transits
+    '@id': '#gaia_source.phot_bp_n_blended_transits'
+    datatype: short
+    description: phot_bp_n_blended_transits
+    mysql:datatype: SMALLINT
+  - name: phot_rp_n_contaminated_transits
+    '@id': '#gaia_source.phot_rp_n_contaminated_transits'
+    datatype: short
+    description: phot_rp_n_contaminated_transits
+    mysql:datatype: SMALLINT
+  - name: phot_rp_n_blended_transits
+    '@id': '#gaia_source.phot_rp_n_blended_transits'
+    datatype: short
+    description: phot_rp_n_blended_transits
+    mysql:datatype: SMALLINT
+  - name: phot_proc_mode
+    '@id': '#gaia_source.phot_proc_mode'
+    datatype: byte
+    description: phot_proc_mode
+    mysql:datatype: TINYINT
+  - name: bp_rp
+    '@id': '#gaia_source.bp_rp'
+    datatype: float
+    description: bp_rp
+    mysql:datatype: FLOAT
+  - name: bp_g
+    '@id': '#gaia_source.bp_g'
+    datatype: float
+    description: bp_g
+    mysql:datatype: FLOAT
+  - name: g_rp
+    '@id': '#gaia_source.g_rp'
+    datatype: float
+    description: g_rp
+    mysql:datatype: FLOAT
+  - name: radial_velocity
+    '@id': '#gaia_source.radial_velocity'
+    datatype: float
+    description: radial_velocity
+    mysql:datatype: FLOAT
+  - name: radial_velocity_error
+    '@id': '#gaia_source.radial_velocity_error'
+    datatype: float
+    description: radial_velocity_error
+    mysql:datatype: FLOAT
+  - name: rv_method_used
+    '@id': '#gaia_source.rv_method_used'
+    datatype: byte
+    description: rv_method_used
+    mysql:datatype: TINYINT
+  - name: rv_nb_transits
+    '@id': '#gaia_source.rv_nb_transits'
+    datatype: short
+    description: rv_nb_transits
+    mysql:datatype: SMALLINT
+  - name: rv_nb_deblended_transits
+    '@id': '#gaia_source.rv_nb_deblended_transits'
+    datatype: short
+    description: rv_nb_deblended_transits
+    mysql:datatype: SMALLINT
+  - name: rv_visibility_periods_used
+    '@id': '#gaia_source.rv_visibility_periods_used'
+    datatype: short
+    description: rv_visibility_periods_used
+    mysql:datatype: SMALLINT
+  - name: rv_expected_sig_to_noise
+    '@id': '#gaia_source.rv_expected_sig_to_noise'
+    datatype: float
+    description: rv_expected_sig_to_noise
+    mysql:datatype: FLOAT
+  - name: rv_renormalised_gof
+    '@id': '#gaia_source.rv_renormalised_gof'
+    datatype: float
+    description: rv_renormalised_gof
+    mysql:datatype: FLOAT
+  - name: rv_chisq_pvalue
+    '@id': '#gaia_source.rv_chisq_pvalue'
+    datatype: float
+    description: rv_chisq_pvalue
+    mysql:datatype: FLOAT
+  - name: rv_time_duration
+    '@id': '#gaia_source.rv_time_duration'
+    datatype: float
+    description: rv_time_duration
+    mysql:datatype: FLOAT
+  - name: rv_amplitude_robust
+    '@id': '#gaia_source.rv_amplitude_robust'
+    datatype: float
+    description: rv_amplitude_robust
+    mysql:datatype: FLOAT
+  - name: rv_template_teff
+    '@id': '#gaia_source.rv_template_teff'
+    datatype: float
+    description: rv_template_teff
+    mysql:datatype: FLOAT
+  - name: rv_template_logg
+    '@id': '#gaia_source.rv_template_logg'
+    datatype: float
+    description: rv_template_logg
+    mysql:datatype: FLOAT
+  - name: rv_template_fe_h
+    '@id': '#gaia_source.rv_template_fe_h'
+    datatype: float
+    description: rv_template_fe_h
+    mysql:datatype: FLOAT
+  - name: rv_atm_param_origin
+    '@id': '#gaia_source.rv_atm_param_origin'
+    datatype: short
+    description: rv_atm_param_origin
+    mysql:datatype: SMALLINT
+  - name: vbroad
+    '@id': '#gaia_source.vbroad'
+    datatype: float
+    description: vbroad
+    mysql:datatype: FLOAT
+  - name: vbroad_error
+    '@id': '#gaia_source.vbroad_error'
+    datatype: float
+    description: vbroad_error
+    mysql:datatype: FLOAT
+  - name: vbroad_nb_transits
+    '@id': '#gaia_source.vbroad_nb_transits'
+    datatype: short
+    description: vbroad_nb_transits
+    mysql:datatype: SMALLINT
+  - name: grvs_mag
+    '@id': '#gaia_source.grvs_mag'
+    datatype: float
+    description: grvs_mag
+    mysql:datatype: FLOAT
+  - name: grvs_mag_error
+    '@id': '#gaia_source.grvs_mag_error'
+    datatype: float
+    description: grvs_mag_error
+    mysql:datatype: FLOAT
+  - name: grvs_mag_nb_transits
+    '@id': '#gaia_source.grvs_mag_nb_transits'
+    datatype: short
+    description: grvs_mag_nb_transits
+    mysql:datatype: SMALLINT
+  - name: rvs_spec_sig_to_noise
+    '@id': '#gaia_source.rvs_spec_sig_to_noise'
+    datatype: float
+    description: rvs_spec_sig_to_noise
+    mysql:datatype: FLOAT
+  - name: phot_variable_flag
+    '@id': '#gaia_source.phot_variable_flag'
+    datatype: string
+    description: phot_variable_flag
+    length: 16
+    mysql:datatype: VARCHAR(16)
+    votable:arraysize: '*'
+  - name: l
+    '@id': '#gaia_source.l'
+    datatype: double
+    description: l__
+    mysql:datatype: DOUBLE
+  - name: b
+    '@id': '#gaia_source.b'
+    datatype: double
+    description: b__
+    mysql:datatype: DOUBLE
+  - name: ecl_lon
+    '@id': '#gaia_source.ecl_lon'
+    datatype: double
+    description: ecl_lon
+    mysql:datatype: DOUBLE
+  - name: ecl_lat
+    '@id': '#gaia_source.ecl_lat'
+    datatype: double
+    description: ecl_lat
+    mysql:datatype: DOUBLE
+  - name: in_qso_candidates
+    '@id': '#gaia_source.in_qso_candidates'
+    datatype: byte
+    description: in_qso_candidates
+    mysql:datatype: TINYINT
+  - name: in_galaxy_candidates
+    '@id': '#gaia_source.in_galaxy_candidates'
+    datatype: byte
+    description: in_galaxy_candidates
+    mysql:datatype: TINYINT
+  - name: non_single_star
+    '@id': '#gaia_source.non_single_star'
+    datatype: short
+    description: non_single_star
+    mysql:datatype: SMALLINT
+  - name: has_xp_continuous
+    '@id': '#gaia_source.has_xp_continuous'
+    datatype: byte
+    description: has_xp_continuous
+    mysql:datatype: TINYINT
+  - name: has_xp_sampled
+    '@id': '#gaia_source.has_xp_sampled'
+    datatype: byte
+    description: has_xp_sampled
+    mysql:datatype: TINYINT
+  - name: has_rvs
+    '@id': '#gaia_source.has_rvs'
+    datatype: byte
+    description: has_rvs
+    mysql:datatype: TINYINT
+  - name: has_epoch_photometry
+    '@id': '#gaia_source.has_epoch_photometry'
+    datatype: byte
+    description: has_epoch_photometry
+    mysql:datatype: TINYINT
+  - name: has_epoch_rv
+    '@id': '#gaia_source.has_epoch_rv'
+    datatype: byte
+    description: has_epoch_rv
+    mysql:datatype: TINYINT
+  - name: has_mcmc_gspphot
+    '@id': '#gaia_source.has_mcmc_gspphot'
+    datatype: byte
+    description: has_mcmc_gspphot
+    mysql:datatype: TINYINT
+  - name: has_mcmc_msc
+    '@id': '#gaia_source.has_mcmc_msc'
+    datatype: byte
+    description: has_mcmc_msc
+    mysql:datatype: TINYINT
+  - name: in_andromeda_survey
+    '@id': '#gaia_source.in_andromeda_survey'
+    datatype: byte
+    description: in_andromeda_survey
+    mysql:datatype: TINYINT
+  - name: classprob_dsc_combmod_quasar
+    '@id': '#gaia_source.classprob_dsc_combmod_quasar'
+    datatype: float
+    description: classprob_dsc_combmod_quasar
+    mysql:datatype: FLOAT
+  - name: classprob_dsc_combmod_galaxy
+    '@id': '#gaia_source.classprob_dsc_combmod_galaxy'
+    datatype: float
+    description: classprob_dsc_combmod_galaxy
+    mysql:datatype: FLOAT
+  - name: classprob_dsc_combmod_star
+    '@id': '#gaia_source.classprob_dsc_combmod_star'
+    datatype: float
+    description: classprob_dsc_combmod_star
+    mysql:datatype: FLOAT
+  - name: teff_gspphot
+    '@id': '#gaia_source.teff_gspphot'
+    datatype: float
+    description: teff_gspphot
+    mysql:datatype: FLOAT
+  - name: teff_gspphot_lower
+    '@id': '#gaia_source.teff_gspphot_lower'
+    datatype: float
+    description: teff_gspphot_lower
+    mysql:datatype: FLOAT
+  - name: teff_gspphot_upper
+    '@id': '#gaia_source.teff_gspphot_upper'
+    datatype: float
+    description: teff_gspphot_upper
+    mysql:datatype: FLOAT
+  - name: logg_gspphot
+    '@id': '#gaia_source.logg_gspphot'
+    datatype: float
+    description: logg_gspphot
+    mysql:datatype: FLOAT
+  - name: logg_gspphot_lower
+    '@id': '#gaia_source.logg_gspphot_lower'
+    datatype: float
+    description: logg_gspphot_lower
+    mysql:datatype: FLOAT
+  - name: logg_gspphot_upper
+    '@id': '#gaia_source.logg_gspphot_upper'
+    datatype: float
+    description: logg_gspphot_upper
+    mysql:datatype: FLOAT
+  - name: mh_gspphot
+    '@id': '#gaia_source.mh_gspphot'
+    datatype: float
+    description: mh_gspphot
+    mysql:datatype: FLOAT
+  - name: mh_gspphot_lower
+    '@id': '#gaia_source.mh_gspphot_lower'
+    datatype: float
+    description: mh_gspphot_lower
+    mysql:datatype: FLOAT
+  - name: mh_gspphot_upper
+    '@id': '#gaia_source.mh_gspphot_upper'
+    datatype: float
+    description: mh_gspphot_upper
+    mysql:datatype: FLOAT
+  - name: distance_gspphot
+    '@id': '#gaia_source.distance_gspphot'
+    datatype: float
+    description: distance_gspphot
+    mysql:datatype: FLOAT
+  - name: distance_gspphot_lower
+    '@id': '#gaia_source.distance_gspphot_lower'
+    datatype: float
+    description: distance_gspphot_lower
+    mysql:datatype: FLOAT
+  - name: distance_gspphot_upper
+    '@id': '#gaia_source.distance_gspphot_upper'
+    datatype: float
+    description: distance_gspphot_upper
+    mysql:datatype: FLOAT
+  - name: azero_gspphot
+    '@id': '#gaia_source.azero_gspphot'
+    datatype: float
+    description: azero_gspphot
+    mysql:datatype: FLOAT
+  - name: azero_gspphot_lower
+    '@id': '#gaia_source.azero_gspphot_lower'
+    datatype: float
+    description: azero_gspphot_lower
+    mysql:datatype: FLOAT
+  - name: azero_gspphot_upper
+    '@id': '#gaia_source.azero_gspphot_upper'
+    datatype: float
+    description: azero_gspphot_upper
+    mysql:datatype: FLOAT
+  - name: ag_gspphot
+    '@id': '#gaia_source.ag_gspphot'
+    datatype: float
+    description: ag_gspphot
+    mysql:datatype: FLOAT
+  - name: ag_gspphot_lower
+    '@id': '#gaia_source.ag_gspphot_lower'
+    datatype: float
+    description: ag_gspphot_lower
+    mysql:datatype: FLOAT
+  - name: ag_gspphot_upper
+    '@id': '#gaia_source.ag_gspphot_upper'
+    datatype: float
+    description: ag_gspphot_upper
+    mysql:datatype: FLOAT
+  - name: ebpminrp_gspphot
+    '@id': '#gaia_source.ebpminrp_gspphot'
+    datatype: float
+    description: ebpminrp_gspphot
+    mysql:datatype: FLOAT
+  - name: ebpminrp_gspphot_lower
+    '@id': '#gaia_source.ebpminrp_gspphot_lower'
+    datatype: float
+    description: ebpminrp_gspphot_lower
+    mysql:datatype: FLOAT
+  - name: ebpminrp_gspphot_upper
+    '@id': '#gaia_source.ebpminrp_gspphot_upper'
+    datatype: float
+    description: ebpminrp_gspphot_upper
+    mysql:datatype: FLOAT
+  - name: libname_gspphot
+    '@id': '#gaia_source.libname_gspphot'
+    datatype: string
+    description: libname_gspphot
+    length: 16
+    mysql:datatype: VARCHAR(16)
+    votable:arraysize: '*'
+  - name: chunkId
+    '@id': '#gaia_source.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#gaia_source.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: ngpv7_gaiaids
+  '@id': '#ngpv7_gaiaids'
+  description: list of IDs for verification tests
+  columns:
+  - name: source_id
+    '@id': '#ngpv7_gaiaids.source_id'
+    datatype: long
+    description: source_id
+    mysql:datatype: BIGINT NOT NULL

@@ -1,0 +1,703 @@
+name: vhsdr7
+'@id': '#vhsdr7'
+description: Database vhsdr7
+tables:
+- name: vhsSource
+  '@id': '#vhsSource'
+  description: VHSDR7 vhsSource table
+  columns:
+  - name: sourceid
+    '@id': '#vhsSource.sourceid'
+    datatype: long
+    description: sourceid
+    mysql:datatype: BIGINT
+  - name: cuEventID
+    '@id': '#vhsSource.cuEventID'
+    datatype: int
+    description: cuEventID
+    mysql:datatype: INT
+  - name: frameSetID
+    '@id': '#vhsSource.frameSetID'
+    datatype: long
+    description: frameSetID
+    mysql:datatype: BIGINT
+  - name: ra
+    '@id': '#vhsSource.ra'
+    datatype: double
+    description: ra_
+    mysql:datatype: DOUBLE
+  - name: dec
+    '@id': '#vhsSource.dec'
+    datatype: double
+    description: dec
+    mysql:datatype: DOUBLE
+  - name: cx
+    '@id': '#vhsSource.cx'
+    datatype: double
+    description: cx_
+    mysql:datatype: DOUBLE
+  - name: cy
+    '@id': '#vhsSource.cy'
+    datatype: double
+    description: cy_
+    mysql:datatype: DOUBLE
+  - name: cz
+    '@id': '#vhsSource.cz'
+    datatype: double
+    description: cz_
+    mysql:datatype: DOUBLE
+  - name: htmID
+    '@id': '#vhsSource.htmID'
+    datatype: long
+    description: htmID
+    mysql:datatype: BIGINT
+  - name: l
+    '@id': '#vhsSource.l'
+    datatype: double
+    description: l__
+    mysql:datatype: DOUBLE
+  - name: b
+    '@id': '#vhsSource.b'
+    datatype: double
+    description: b__
+    mysql:datatype: DOUBLE
+  - name: lambda
+    '@id': '#vhsSource.lambda'
+    datatype: double
+    description: lambda
+    mysql:datatype: DOUBLE
+  - name: eta
+    '@id': '#vhsSource.eta'
+    datatype: double
+    description: eta
+    mysql:datatype: DOUBLE
+  - name: priOrSec
+    '@id': '#vhsSource.priOrSec'
+    datatype: long
+    description: priOrSec
+    mysql:datatype: BIGINT
+  - name: ymjPnt
+    '@id': '#vhsSource.ymjPnt'
+    datatype: float
+    description: ymjPnt
+    mysql:datatype: FLOAT
+  - name: ymjPntErr
+    '@id': '#vhsSource.ymjPntErr'
+    datatype: float
+    description: ymjPntErr
+    mysql:datatype: FLOAT
+  - name: jmhPnt
+    '@id': '#vhsSource.jmhPnt'
+    datatype: float
+    description: jmhPnt
+    mysql:datatype: FLOAT
+  - name: jmhPntErr
+    '@id': '#vhsSource.jmhPntErr'
+    datatype: float
+    description: jmhPntErr
+    mysql:datatype: FLOAT
+  - name: hmksPnt
+    '@id': '#vhsSource.hmksPnt'
+    datatype: float
+    description: hmksPnt
+    mysql:datatype: FLOAT
+  - name: hmksPntErr
+    '@id': '#vhsSource.hmksPntErr'
+    datatype: float
+    description: hmksPntErr
+    mysql:datatype: FLOAT
+  - name: jmksPnt
+    '@id': '#vhsSource.jmksPnt'
+    datatype: float
+    description: jmksPnt
+    mysql:datatype: FLOAT
+  - name: jmksPntErr
+    '@id': '#vhsSource.jmksPntErr'
+    datatype: float
+    description: jmksPntErr
+    mysql:datatype: FLOAT
+  - name: ymjExt
+    '@id': '#vhsSource.ymjExt'
+    datatype: float
+    description: ymjExt
+    mysql:datatype: FLOAT
+  - name: ymjExtErr
+    '@id': '#vhsSource.ymjExtErr'
+    datatype: float
+    description: ymjExtErr
+    mysql:datatype: FLOAT
+  - name: jmhExt
+    '@id': '#vhsSource.jmhExt'
+    datatype: float
+    description: jmhExt
+    mysql:datatype: FLOAT
+  - name: jmhExtErr
+    '@id': '#vhsSource.jmhExtErr'
+    datatype: float
+    description: jmhExtErr
+    mysql:datatype: FLOAT
+  - name: hmksExt
+    '@id': '#vhsSource.hmksExt'
+    datatype: float
+    description: hmksExt
+    mysql:datatype: FLOAT
+  - name: hmksExtErr
+    '@id': '#vhsSource.hmksExtErr'
+    datatype: float
+    description: hmksExtErr
+    mysql:datatype: FLOAT
+  - name: jmksExt
+    '@id': '#vhsSource.jmksExt'
+    datatype: float
+    description: jmksExt
+    mysql:datatype: FLOAT
+  - name: jmksExtErr
+    '@id': '#vhsSource.jmksExtErr'
+    datatype: float
+    description: jmksExtErr
+    mysql:datatype: FLOAT
+  - name: mergedClassStat
+    '@id': '#vhsSource.mergedClassStat'
+    datatype: float
+    description: mergedClassStat
+    mysql:datatype: FLOAT
+  - name: mergedClass
+    '@id': '#vhsSource.mergedClass'
+    datatype: short
+    description: mergedClass
+    mysql:datatype: SMALLINT
+  - name: pStar
+    '@id': '#vhsSource.pStar'
+    datatype: float
+    description: pStar
+    mysql:datatype: FLOAT
+  - name: pGalaxy
+    '@id': '#vhsSource.pGalaxy'
+    datatype: float
+    description: pGalaxy
+    mysql:datatype: FLOAT
+  - name: pNoise
+    '@id': '#vhsSource.pNoise'
+    datatype: float
+    description: pNoise
+    mysql:datatype: FLOAT
+  - name: pSaturated
+    '@id': '#vhsSource.pSaturated'
+    datatype: float
+    description: pSaturated
+    mysql:datatype: FLOAT
+  - name: eBV
+    '@id': '#vhsSource.eBV'
+    datatype: float
+    description: eBV
+    mysql:datatype: FLOAT
+  - name: aY
+    '@id': '#vhsSource.aY'
+    datatype: float
+    description: aY_
+    mysql:datatype: FLOAT
+  - name: aJ
+    '@id': '#vhsSource.aJ'
+    datatype: float
+    description: aJ_
+    mysql:datatype: FLOAT
+  - name: aH
+    '@id': '#vhsSource.aH'
+    datatype: float
+    description: aH_
+    mysql:datatype: FLOAT
+  - name: aKs
+    '@id': '#vhsSource.aKs'
+    datatype: float
+    description: aKs
+    mysql:datatype: FLOAT
+  - name: yMjd
+    '@id': '#vhsSource.yMjd'
+    datatype: double
+    description: yMjd
+    mysql:datatype: DOUBLE
+  - name: yPetroMag
+    '@id': '#vhsSource.yPetroMag'
+    datatype: float
+    description: yPetroMag
+    mysql:datatype: FLOAT
+  - name: yPetroMagErr
+    '@id': '#vhsSource.yPetroMagErr'
+    datatype: float
+    description: yPetroMagErr
+    mysql:datatype: FLOAT
+  - name: yAperMag3
+    '@id': '#vhsSource.yAperMag3'
+    datatype: float
+    description: yAperMag3
+    mysql:datatype: FLOAT
+  - name: yAperMag3Err
+    '@id': '#vhsSource.yAperMag3Err'
+    datatype: float
+    description: yAperMag3Err
+    mysql:datatype: FLOAT
+  - name: yAperMag4
+    '@id': '#vhsSource.yAperMag4'
+    datatype: float
+    description: yAperMag4
+    mysql:datatype: FLOAT
+  - name: yAperMag4Err
+    '@id': '#vhsSource.yAperMag4Err'
+    datatype: float
+    description: yAperMag4Err
+    mysql:datatype: FLOAT
+  - name: yAperMag6
+    '@id': '#vhsSource.yAperMag6'
+    datatype: float
+    description: yAperMag6
+    mysql:datatype: FLOAT
+  - name: yAperMag6Err
+    '@id': '#vhsSource.yAperMag6Err'
+    datatype: float
+    description: yAperMag6Err
+    mysql:datatype: FLOAT
+  - name: yAperMagNoAperCorr3
+    '@id': '#vhsSource.yAperMagNoAperCorr3'
+    datatype: float
+    description: yAperMagNoAperCorr3
+    mysql:datatype: FLOAT
+  - name: yAperMagNoAperCorr4
+    '@id': '#vhsSource.yAperMagNoAperCorr4'
+    datatype: float
+    description: yAperMagNoAperCorr4
+    mysql:datatype: FLOAT
+  - name: yAperMagNoAperCorr6
+    '@id': '#vhsSource.yAperMagNoAperCorr6'
+    datatype: float
+    description: yAperMagNoAperCorr6
+    mysql:datatype: FLOAT
+  - name: yHlCorSMjRadAs
+    '@id': '#vhsSource.yHlCorSMjRadAs'
+    datatype: float
+    description: yHlCorSMjRadAs
+    mysql:datatype: FLOAT
+  - name: yGausig
+    '@id': '#vhsSource.yGausig'
+    datatype: float
+    description: yGausig
+    mysql:datatype: FLOAT
+  - name: yEll
+    '@id': '#vhsSource.yEll'
+    datatype: float
+    description: yEll
+    mysql:datatype: FLOAT
+  - name: yPA
+    '@id': '#vhsSource.yPA'
+    datatype: float
+    description: yPA
+    mysql:datatype: FLOAT
+  - name: yErrBits
+    '@id': '#vhsSource.yErrBits'
+    datatype: int
+    description: yErrBits
+    mysql:datatype: INT
+  - name: yAverageConf
+    '@id': '#vhsSource.yAverageConf'
+    datatype: float
+    description: yAverageConf
+    mysql:datatype: FLOAT
+  - name: yClass
+    '@id': '#vhsSource.yClass'
+    datatype: short
+    description: yClass
+    mysql:datatype: SMALLINT
+  - name: yClassStat
+    '@id': '#vhsSource.yClassStat'
+    datatype: float
+    description: yClassStat
+    mysql:datatype: FLOAT
+  - name: yppErrBits
+    '@id': '#vhsSource.yppErrBits'
+    datatype: int
+    description: yppErrBits
+    mysql:datatype: INT
+  - name: ySeqNum
+    '@id': '#vhsSource.ySeqNum'
+    datatype: int
+    description: ySeqNum
+    mysql:datatype: INT
+  - name: yXi
+    '@id': '#vhsSource.yXi'
+    datatype: float
+    description: yXi
+    mysql:datatype: FLOAT
+  - name: yEta
+    '@id': '#vhsSource.yEta'
+    datatype: float
+    description: yEta
+    mysql:datatype: FLOAT
+  - name: jMjd
+    '@id': '#vhsSource.jMjd'
+    datatype: double
+    description: jMjd
+    mysql:datatype: DOUBLE
+  - name: jPetroMag
+    '@id': '#vhsSource.jPetroMag'
+    datatype: float
+    description: jPetroMag
+    mysql:datatype: FLOAT
+  - name: jPetroMagErr
+    '@id': '#vhsSource.jPetroMagErr'
+    datatype: float
+    description: jPetroMagErr
+    mysql:datatype: FLOAT
+  - name: jAperMag3
+    '@id': '#vhsSource.jAperMag3'
+    datatype: float
+    description: jAperMag3
+    mysql:datatype: FLOAT
+  - name: jAperMag3Err
+    '@id': '#vhsSource.jAperMag3Err'
+    datatype: float
+    description: jAperMag3Err
+    mysql:datatype: FLOAT
+  - name: jAperMag4
+    '@id': '#vhsSource.jAperMag4'
+    datatype: float
+    description: jAperMag4
+    mysql:datatype: FLOAT
+  - name: jAperMag4Err
+    '@id': '#vhsSource.jAperMag4Err'
+    datatype: float
+    description: jAperMag4Err
+    mysql:datatype: FLOAT
+  - name: jAperMag6
+    '@id': '#vhsSource.jAperMag6'
+    datatype: float
+    description: jAperMag6
+    mysql:datatype: FLOAT
+  - name: jAperMag6Err
+    '@id': '#vhsSource.jAperMag6Err'
+    datatype: float
+    description: jAperMag6Err
+    mysql:datatype: FLOAT
+  - name: jAperMagNoAperCorr3
+    '@id': '#vhsSource.jAperMagNoAperCorr3'
+    datatype: float
+    description: jAperMagNoAperCorr3
+    mysql:datatype: FLOAT
+  - name: jAperMagNoAperCorr4
+    '@id': '#vhsSource.jAperMagNoAperCorr4'
+    datatype: float
+    description: jAperMagNoAperCorr4
+    mysql:datatype: FLOAT
+  - name: jAperMagNoAperCorr6
+    '@id': '#vhsSource.jAperMagNoAperCorr6'
+    datatype: float
+    description: jAperMagNoAperCorr6
+    mysql:datatype: FLOAT
+  - name: jHlCorSMjRadAs
+    '@id': '#vhsSource.jHlCorSMjRadAs'
+    datatype: float
+    description: jHlCorSMjRadAs
+    mysql:datatype: FLOAT
+  - name: jGausig
+    '@id': '#vhsSource.jGausig'
+    datatype: float
+    description: jGausig
+    mysql:datatype: FLOAT
+  - name: jEll
+    '@id': '#vhsSource.jEll'
+    datatype: float
+    description: jEll
+    mysql:datatype: FLOAT
+  - name: jPA
+    '@id': '#vhsSource.jPA'
+    datatype: float
+    description: jPA
+    mysql:datatype: FLOAT
+  - name: jErrBits
+    '@id': '#vhsSource.jErrBits'
+    datatype: int
+    description: jErrBits
+    mysql:datatype: INT
+  - name: jAverageConf
+    '@id': '#vhsSource.jAverageConf'
+    datatype: float
+    description: jAverageConf
+    mysql:datatype: FLOAT
+  - name: jClass
+    '@id': '#vhsSource.jClass'
+    datatype: short
+    description: jClass
+    mysql:datatype: SMALLINT
+  - name: jClassStat
+    '@id': '#vhsSource.jClassStat'
+    datatype: float
+    description: jClassStat
+    mysql:datatype: FLOAT
+  - name: jppErrBits
+    '@id': '#vhsSource.jppErrBits'
+    datatype: int
+    description: jppErrBits
+    mysql:datatype: INT
+  - name: jSeqNum
+    '@id': '#vhsSource.jSeqNum'
+    datatype: int
+    description: jSeqNum
+    mysql:datatype: INT
+  - name: jXi
+    '@id': '#vhsSource.jXi'
+    datatype: float
+    description: jXi
+    mysql:datatype: FLOAT
+  - name: jEta
+    '@id': '#vhsSource.jEta'
+    datatype: float
+    description: jEta
+    mysql:datatype: FLOAT
+  - name: hMjd
+    '@id': '#vhsSource.hMjd'
+    datatype: double
+    description: hMjd
+    mysql:datatype: DOUBLE
+  - name: hPetroMag
+    '@id': '#vhsSource.hPetroMag'
+    datatype: float
+    description: hPetroMag
+    mysql:datatype: FLOAT
+  - name: hPetroMagErr
+    '@id': '#vhsSource.hPetroMagErr'
+    datatype: float
+    description: hPetroMagErr
+    mysql:datatype: FLOAT
+  - name: hAperMag3
+    '@id': '#vhsSource.hAperMag3'
+    datatype: float
+    description: hAperMag3
+    mysql:datatype: FLOAT
+  - name: hAperMag3Err
+    '@id': '#vhsSource.hAperMag3Err'
+    datatype: float
+    description: hAperMag3Err
+    mysql:datatype: FLOAT
+  - name: hAperMag4
+    '@id': '#vhsSource.hAperMag4'
+    datatype: float
+    description: hAperMag4
+    mysql:datatype: FLOAT
+  - name: hAperMag4Err
+    '@id': '#vhsSource.hAperMag4Err'
+    datatype: float
+    description: hAperMag4Err
+    mysql:datatype: FLOAT
+  - name: hAperMag6
+    '@id': '#vhsSource.hAperMag6'
+    datatype: float
+    description: hAperMag6
+    mysql:datatype: FLOAT
+  - name: hAperMag6Err
+    '@id': '#vhsSource.hAperMag6Err'
+    datatype: float
+    description: hAperMag6Err
+    mysql:datatype: FLOAT
+  - name: hAperMagNoAperCorr3
+    '@id': '#vhsSource.hAperMagNoAperCorr3'
+    datatype: float
+    description: hAperMagNoAperCorr3
+    mysql:datatype: FLOAT
+  - name: hAperMagNoAperCorr4
+    '@id': '#vhsSource.hAperMagNoAperCorr4'
+    datatype: float
+    description: hAperMagNoAperCorr4
+    mysql:datatype: FLOAT
+  - name: hAperMagNoAperCorr6
+    '@id': '#vhsSource.hAperMagNoAperCorr6'
+    datatype: float
+    description: hAperMagNoAperCorr6
+    mysql:datatype: FLOAT
+  - name: hHlCorSMjRadAs
+    '@id': '#vhsSource.hHlCorSMjRadAs'
+    datatype: float
+    description: hHlCorSMjRadAs
+    mysql:datatype: FLOAT
+  - name: hGausig
+    '@id': '#vhsSource.hGausig'
+    datatype: float
+    description: hGausig
+    mysql:datatype: FLOAT
+  - name: hEll
+    '@id': '#vhsSource.hEll'
+    datatype: float
+    description: hEll
+    mysql:datatype: FLOAT
+  - name: hPA
+    '@id': '#vhsSource.hPA'
+    datatype: float
+    description: hPA
+    mysql:datatype: FLOAT
+  - name: hErrBits
+    '@id': '#vhsSource.hErrBits'
+    datatype: int
+    description: hErrBits
+    mysql:datatype: INT
+  - name: hAverageConf
+    '@id': '#vhsSource.hAverageConf'
+    datatype: float
+    description: hAverageConf
+    mysql:datatype: FLOAT
+  - name: hClass
+    '@id': '#vhsSource.hClass'
+    datatype: short
+    description: hClass
+    mysql:datatype: SMALLINT
+  - name: hClassStat
+    '@id': '#vhsSource.hClassStat'
+    datatype: float
+    description: hClassStat
+    mysql:datatype: FLOAT
+  - name: hppErrBits
+    '@id': '#vhsSource.hppErrBits'
+    datatype: int
+    description: hppErrBits
+    mysql:datatype: INT
+  - name: hSeqNum
+    '@id': '#vhsSource.hSeqNum'
+    datatype: int
+    description: hSeqNum
+    mysql:datatype: INT
+  - name: hXi
+    '@id': '#vhsSource.hXi'
+    datatype: float
+    description: hXi
+    mysql:datatype: FLOAT
+  - name: hEta
+    '@id': '#vhsSource.hEta'
+    datatype: float
+    description: hEta
+    mysql:datatype: FLOAT
+  - name: ksMjd
+    '@id': '#vhsSource.ksMjd'
+    datatype: double
+    description: ksMjd
+    mysql:datatype: DOUBLE
+  - name: ksPetroMag
+    '@id': '#vhsSource.ksPetroMag'
+    datatype: float
+    description: ksPetroMag
+    mysql:datatype: FLOAT
+  - name: ksPetroMagErr
+    '@id': '#vhsSource.ksPetroMagErr'
+    datatype: float
+    description: ksPetroMagErr
+    mysql:datatype: FLOAT
+  - name: ksAperMag3
+    '@id': '#vhsSource.ksAperMag3'
+    datatype: float
+    description: ksAperMag3
+    mysql:datatype: FLOAT
+  - name: ksAperMag3Err
+    '@id': '#vhsSource.ksAperMag3Err'
+    datatype: float
+    description: ksAperMag3Err
+    mysql:datatype: FLOAT
+  - name: ksAperMag4
+    '@id': '#vhsSource.ksAperMag4'
+    datatype: float
+    description: ksAperMag4
+    mysql:datatype: FLOAT
+  - name: ksAperMag4Err
+    '@id': '#vhsSource.ksAperMag4Err'
+    datatype: float
+    description: ksAperMag4Err
+    mysql:datatype: FLOAT
+  - name: ksAperMag6
+    '@id': '#vhsSource.ksAperMag6'
+    datatype: float
+    description: ksAperMag6
+    mysql:datatype: FLOAT
+  - name: ksAperMag6Err
+    '@id': '#vhsSource.ksAperMag6Err'
+    datatype: float
+    description: ksAperMag6Err
+    mysql:datatype: FLOAT
+  - name: ksAperMagNoAperCorr3
+    '@id': '#vhsSource.ksAperMagNoAperCorr3'
+    datatype: float
+    description: ksAperMagNoAperCorr3
+    mysql:datatype: FLOAT
+  - name: ksAperMagNoAperCorr4
+    '@id': '#vhsSource.ksAperMagNoAperCorr4'
+    datatype: float
+    description: ksAperMagNoAperCorr4
+    mysql:datatype: FLOAT
+  - name: ksAperMagNoAperCorr6
+    '@id': '#vhsSource.ksAperMagNoAperCorr6'
+    datatype: float
+    description: ksAperMagNoAperCorr6
+    mysql:datatype: FLOAT
+  - name: ksHlCorSMjRadAs
+    '@id': '#vhsSource.ksHlCorSMjRadAs'
+    datatype: float
+    description: ksHlCorSMjRadAs
+    mysql:datatype: FLOAT
+  - name: ksGausig
+    '@id': '#vhsSource.ksGausig'
+    datatype: float
+    description: ksGausig
+    mysql:datatype: FLOAT
+  - name: ksEll
+    '@id': '#vhsSource.ksEll'
+    datatype: float
+    description: ksEll
+    mysql:datatype: FLOAT
+  - name: ksPA
+    '@id': '#vhsSource.ksPA'
+    datatype: float
+    description: ksPA
+    mysql:datatype: FLOAT
+  - name: ksErrBits
+    '@id': '#vhsSource.ksErrBits'
+    datatype: int
+    description: ksErrBits
+    mysql:datatype: INT
+  - name: ksAverageConf
+    '@id': '#vhsSource.ksAverageConf'
+    datatype: float
+    description: ksAverageConf
+    mysql:datatype: FLOAT
+  - name: ksClass
+    '@id': '#vhsSource.ksClass'
+    datatype: short
+    description: ksClass
+    mysql:datatype: SMALLINT
+  - name: ksClassStat
+    '@id': '#vhsSource.ksClassStat'
+    datatype: float
+    description: ksClassStat
+    mysql:datatype: FLOAT
+  - name: ksppErrBits
+    '@id': '#vhsSource.ksppErrBits'
+    datatype: int
+    description: ksppErrBits
+    mysql:datatype: INT
+  - name: ksSeqNum
+    '@id': '#vhsSource.ksSeqNum'
+    datatype: int
+    description: ksSeqNum
+    mysql:datatype: INT
+  - name: ksXi
+    '@id': '#vhsSource.ksXi'
+    datatype: float
+    description: ksXi
+    mysql:datatype: FLOAT
+  - name: ksEta
+    '@id': '#vhsSource.ksEta'
+    datatype: float
+    description: ksEta
+    mysql:datatype: FLOAT
+  - name: chunkId
+    '@id': '#vhsSource.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#vhsSource.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
