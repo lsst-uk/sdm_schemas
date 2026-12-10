@@ -1,0 +1,626 @@
+name: macauff_gaia3x2mass
+'@id': '#macauff_gaia3x2mass'
+description: Match and non-match table for macauff cross-matches of Gaia DR3 and 2MASS PSC & XSC.
+tables:
+- name: gaia_nonmatches_astro_only
+  '@id': '#gaia_nonmatches_astro_only'
+  description: Objects in Gaia DR3 with no counterpart in the 2MASS catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: source_id
+    '@id': '#gaia_nonmatches_astro_only.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID.
+    mysql:datatype: BIGINT
+  - name: designation
+    '@id': '#gaia_nonmatches_astro_only.designation'
+    datatype: string
+    description: The Gaia DR3 object designation.
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#gaia_nonmatches_astro_only.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#gaia_nonmatches_astro_only.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#gaia_nonmatches_astro_only.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: float
+  - name: g
+    '@id': '#gaia_nonmatches_astro_only.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: float
+  - name: rp
+    '@id': '#gaia_nonmatches_astro_only.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: float
+  - name: match_p
+    '@id': '#gaia_nonmatches_astro_only.match_p'
+    datatype: double
+    description: Overall probability that the Gaia DR3 source does not have a corresponding 2MASS detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#gaia_nonmatches_astro_only.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched Gaia object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#gaia_nonmatches_astro_only.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the Gaia DR3 object and the nearest non-matched
+      2MASS source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#gaia_nonmatches_astro_only.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the Gaia object and the nearest non-matched
+      2MASS source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#gaia_nonmatches_astro_only.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#gaia_nonmatches_astro_only.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#gaia_nonmatches_astro_only.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: gaia_nonmatches_astro_photo
+  '@id': '#gaia_nonmatches_astro_photo'
+  description: Objects in Gaia DR3 with no counterpart in the 2MASS catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: source_id
+    '@id': '#gaia_nonmatches_astro_photo.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID.
+    mysql:datatype: BIGINT
+  - name: designation
+    '@id': '#gaia_nonmatches_astro_photo.designation'
+    datatype: string
+    description: The Gaia DR3 object designation.
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#gaia_nonmatches_astro_photo.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#gaia_nonmatches_astro_photo.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#gaia_nonmatches_astro_photo.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: float
+  - name: g
+    '@id': '#gaia_nonmatches_astro_photo.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: float
+  - name: rp
+    '@id': '#gaia_nonmatches_astro_photo.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: float
+  - name: match_p
+    '@id': '#gaia_nonmatches_astro_photo.match_p'
+    datatype: double
+    description: Overall probability that the Gaia source does not have a corresponding 2MASS detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#gaia_nonmatches_astro_photo.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched 2MASS object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#gaia_nonmatches_astro_photo.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the Gaia object and the nearest non-matched
+      2MASS source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#gaia_nonmatches_astro_photo.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the Gaia object and the nearest non-matched
+      2MASS source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#gaia_nonmatches_astro_photo.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#gaia_nonmatches_astro_photo.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#gaia_nonmatches_astro_photo.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: psc_matches_astro_only
+  '@id': '#psc_matches_astro_only'
+  description: Counterpart associations between Gaia and 2MASS, as well as derived values from the cross-match process such as match probability and contamination flux.
+  columns:
+  - name: source_id
+    '@id': '#psc_matches_astro_only.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID.
+    mysql:datatype: BIGINT
+  - name: gaia_designation
+    '@id': '#psc_matches_astro_only.gaia_designation'
+    datatype: string
+    description: The Gaia DR3 object designation.
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#psc_matches_astro_only.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#psc_matches_astro_only.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#psc_matches_astro_only.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: FLOAT
+  - name: g
+    '@id': '#psc_matches_astro_only.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: FLOAT
+  - name: rp
+    '@id': '#psc_matches_astro_only.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: FLOAT
+  - name: 2mass_name
+    '@id': '#psc_matches_astro_only.2mass_name'
+    datatype: string
+    description: The object identifier from the 2MASS catalogue, either the PSC or the XSC.
+    length: 25
+    mysql:datatype: VARCHAR(25)
+    votable:arraysize: '*'
+  - name: 2mass_ra
+    '@id': '#psc_matches_astro_only.2mass_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the 2MASS catalogue.
+    mysql:datatype: DOUBLE
+  - name: 2mass_dec
+    '@id': '#psc_matches_astro_only.2mass_dec'
+    datatype: double
+    description: 2MASS Declination.
+    mysql:datatype: DOUBLE
+  - name: j
+    '@id': '#psc_matches_astro_only.j'
+    datatype: float
+    description: J magnitude from 2MASS.
+    mysql:datatype: FLOAT
+  - name: h
+    '@id': '#psc_matches_astro_only.h'
+    datatype: float
+    description: H magnitude from 2MASS.
+    mysql:datatype: FLOAT
+  - name: k
+    '@id': '#psc_matches_astro_only.k'
+    datatype: float
+    description: K magnitude from 2MASS.
+    mysql:datatype: FLOAT
+  - name: pts_key
+    '@id': '#psc_matches_astro_only.pts_key'
+    datatype: long
+    description: The pts_key column from the 2MASS PSC catalogue
+    mysql:datatype: BIGINT
+  - name: match_p
+    '@id': '#psc_matches_astro_only.match_p'
+    datatype: double
+    description: Overall probability that the Gaia DR3 and 2MASS sources are detections of the same object, as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: separation
+    '@id': '#psc_matches_astro_only.separation'
+    datatype: double
+    description: On-sky distance between the two detections, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: eta
+    '@id': '#psc_matches_astro_only.eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of Gaia DR3-2MASS match, as described by equation
+      37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: xi
+    '@id': '#psc_matches_astro_only.xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of Gaia DR3-2MASS match, as described by equation
+      38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#psc_matches_astro_only.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: 2mass_avg_cont
+    '@id': '#psc_matches_astro_only.2mass_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated 2MASS PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f1
+    '@id': '#psc_matches_astro_only.gaia_cont_f1'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 1% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f10
+    '@id': '#psc_matches_astro_only.gaia_cont_f10'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 10% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: 2mass_cont_f1
+    '@id': '#psc_matches_astro_only.2mass_cont_f1'
+    datatype: double
+    description: Probability of 2MASS source having contaminant of at least 1% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: 2mass_cont_f10
+    '@id': '#psc_matches_astro_only.2mass_cont_f10'
+    datatype: double
+    description: Probability of 2MASS source having contaminant of at least 10% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#psc_matches_astro_only.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#psc_matches_astro_only.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: flags
+    '@id': '#psc_matches_astro_only.flags'
+    datatype: int
+    description: flags
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: psc_matches_astro_photo
+  '@id': '#psc_matches_astro_photo'
+  description: Counterpart associations between Gaia and 2MASS, as well as derived values from the cross-match process such as match probability and contamination flux.
+  columns:
+  - name: source_id
+    '@id': '#psc_matches_astro_photo.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID.
+    mysql:datatype: BIGINT
+  - name: gaia_designation
+    '@id': '#psc_matches_astro_photo.gaia_designation'
+    datatype: string
+    description: The Gaia DR3 object designation.
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#psc_matches_astro_photo.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#psc_matches_astro_photo.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#psc_matches_astro_photo.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: FLOAT
+  - name: g
+    '@id': '#psc_matches_astro_photo.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: FLOAT
+  - name: rp
+    '@id': '#psc_matches_astro_photo.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: FLOAT
+  - name: 2mass_name
+    '@id': '#psc_matches_astro_photo.2mass_name'
+    datatype: string
+    description: The object identifier from the 2MASS catalogue, either the PSC or the XSC.
+    length: 25
+    mysql:datatype: VARCHAR(25)
+    votable:arraysize: '*'
+  - name: 2mass_ra
+    '@id': '#psc_matches_astro_photo.2mass_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the 2MASS catalogue.
+    mysql:datatype: DOUBLE
+  - name: 2mass_dec
+    '@id': '#psc_matches_astro_photo.2mass_dec'
+    datatype: double
+    description: 2MASS Declination.
+    mysql:datatype: DOUBLE
+  - name: j
+    '@id': '#psc_matches_astro_photo.j'
+    datatype: float
+    description: J magnitude from 2MASS.
+    mysql:datatype: FLOAT
+  - name: h
+    '@id': '#psc_matches_astro_photo.h'
+    datatype: float
+    description: H magnitude from 2MASS.
+    mysql:datatype: FLOAT
+  - name: k
+    '@id': '#psc_matches_astro_photo.k'
+    datatype: float
+    description: K magnitude from 2MASS.
+    mysql:datatype: FLOAT
+  - name: pts_key
+    '@id': '#psc_matches_astro_photo.pts_key'
+    datatype: long
+    description: The pts_key column from the 2MASS PSC catalogue
+    mysql:datatype: BIGINT
+  - name: match_p
+    '@id': '#psc_matches_astro_photo.match_p'
+    datatype: double
+    description: Overall probability that the Gaia DR3 and 2MASS sources are detections of the same object, as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: separation
+    '@id': '#psc_matches_astro_photo.separation'
+    datatype: double
+    description: On-sky distance between the two detections, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: eta
+    '@id': '#psc_matches_astro_photo.eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of Gaia DR3-2MASS match, as described by equation
+      37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: xi
+    '@id': '#psc_matches_astro_photo.xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of Gaia DR3-2MASS match, as described by equation
+      38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#psc_matches_astro_photo.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: 2mass_avg_cont
+    '@id': '#psc_matches_astro_photo.2mass_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated 2MASS PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f1
+    '@id': '#psc_matches_astro_photo.gaia_cont_f1'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 1% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f10
+    '@id': '#psc_matches_astro_photo.gaia_cont_f10'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 10% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: 2mass_cont_f1
+    '@id': '#psc_matches_astro_photo.2mass_cont_f1'
+    datatype: double
+    description: Probability of 2MASS source having contaminant of at least 1% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: 2mass_cont_f10
+    '@id': '#psc_matches_astro_photo.2mass_cont_f10'
+    datatype: double
+    description: Probability of 2MASS source having contaminant of at least 10% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#psc_matches_astro_photo.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#psc_matches_astro_photo.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: flags
+    '@id': '#psc_matches_astro_photo.flags'
+    datatype: int
+    description: flags
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: psc_nonmatches_astro_only
+  '@id': '#psc_nonmatches_astro_only'
+  description: Objects in 2MASS with no counterpart in the Gaia DR3 catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: 2mass_name
+    '@id': '#psc_nonmatches_astro_only.2mass_name'
+    datatype: string
+    description: The object identifier from the 2MASS catalogue, either the PSC or the XSC.
+    length: 25
+    mysql:datatype: VARCHAR(25)
+    votable:arraysize: '*'
+  - name: 2mass_ra
+    '@id': '#psc_nonmatches_astro_only.2mass_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the 2MASS catalogue.
+    mysql:datatype: DOUBLE
+  - name: 2mass_dec
+    '@id': '#psc_nonmatches_astro_only.2mass_dec'
+    datatype: double
+    description: 2MASS Declination.
+    mysql:datatype: DOUBLE
+  - name: j
+    '@id': '#psc_nonmatches_astro_only.j'
+    datatype: float
+    description: J magnitude from 2MASS.
+    mysql:datatype: float
+  - name: h
+    '@id': '#psc_nonmatches_astro_only.h'
+    datatype: float
+    description: H magnitude from 2MASS.
+    mysql:datatype: float
+  - name: k
+    '@id': '#psc_nonmatches_astro_only.k'
+    datatype: float
+    description: K magnitude from 2MASS.
+    mysql:datatype: float
+  - name: pts_key
+    '@id': '#psc_nonmatches_astro_only.pts_key'
+    datatype: long
+    description: The pts_key column from the 2MASS PSC catalogue
+    mysql:datatype: BIGINT
+  - name: match_p
+    '@id': '#psc_nonmatches_astro_only.match_p'
+    datatype: double
+    description: Overall probability that the 2MASS source does not have a corresponding Gaia DR3 detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#psc_nonmatches_astro_only.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched Gaia object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#psc_nonmatches_astro_only.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the 2MASS object and the nearest non-matched
+      Gaia source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#psc_nonmatches_astro_only.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the 2MASS object and the nearest non-matched
+      Gaia source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: 2mass_avg_cont
+    '@id': '#psc_nonmatches_astro_only.2mass_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated 2MASS PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#psc_nonmatches_astro_only.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#psc_nonmatches_astro_only.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: psc_nonmatches_astro_photo
+  '@id': '#psc_nonmatches_astro_photo'
+  description: Objects in 2MASS with no counterpart in the Gaia DR3 catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: 2mass_name
+    '@id': '#psc_nonmatches_astro_photo.2mass_name'
+    datatype: string
+    description: The object identifier from the 2MASS catalogue, either the PSC or the XSC.
+    length: 25
+    mysql:datatype: VARCHAR(25)
+    votable:arraysize: '*'
+  - name: 2mass_ra
+    '@id': '#psc_nonmatches_astro_photo.2mass_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the 2MASS catalogue.
+    mysql:datatype: DOUBLE
+  - name: 2mass_dec
+    '@id': '#psc_nonmatches_astro_photo.2mass_dec'
+    datatype: double
+    description: 2MASS Declination.
+    mysql:datatype: DOUBLE
+  - name: j
+    '@id': '#psc_nonmatches_astro_photo.j'
+    datatype: float
+    description: J magnitude from 2MASS.
+    mysql:datatype: float
+  - name: h
+    '@id': '#psc_nonmatches_astro_photo.h'
+    datatype: float
+    description: H magnitude from 2MASS.
+    mysql:datatype: float
+  - name: k
+    '@id': '#psc_nonmatches_astro_photo.k'
+    datatype: float
+    description: K magnitude from 2MASS.
+    mysql:datatype: float
+  - name: pts_key
+    '@id': '#psc_nonmatches_astro_photo.pts_key'
+    datatype: long
+    description: The pts_key column from the 2MASS PSC catalogue
+    mysql:datatype: BIGINT
+  - name: match_p
+    '@id': '#psc_nonmatches_astro_photo.match_p'
+    datatype: double
+    description: Overall probability that the 2MASS source does not have a corresponding Gaia DR3 detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#psc_nonmatches_astro_photo.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched Gaia object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#psc_nonmatches_astro_photo.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the 2MASS object and the nearest non-matched
+      Gaia source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#psc_nonmatches_astro_photo.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the 2MASS object and the nearest non-matched
+      Gaia source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: 2mass_avg_cont
+    '@id': '#psc_nonmatches_astro_photo.2mass_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated 2MASS PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#psc_nonmatches_astro_photo.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#psc_nonmatches_astro_photo.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL

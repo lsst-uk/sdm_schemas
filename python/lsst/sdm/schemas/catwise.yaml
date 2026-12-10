@@ -1,0 +1,998 @@
+name: catwise
+'@id': '#catwise'
+description: Database catwise
+tables:
+- name: catwise_2020
+  '@id': '#catwise_2020'
+  description: catwise_2020 table
+  columns:
+  - name: source_name
+    '@id': '#catwise_2020.source_name'
+    datatype: string
+    description: source_name
+    length: 21
+    mysql:datatype: VARCHAR(21)
+    votable:arraysize: '*'
+  - name: source_id
+    '@id': '#catwise_2020.source_id'
+    datatype: string
+    description: source_id
+    length: 25
+    mysql:datatype: VARCHAR(25)
+    votable:arraysize: '*'
+  - name: ra
+    '@id': '#catwise_2020.ra'
+    datatype: double
+    description: ra_
+    mysql:datatype: DOUBLE
+  - name: dec
+    '@id': '#catwise_2020.dec'
+    datatype: double
+    description: dec
+    mysql:datatype: DOUBLE
+  - name: sigra
+    '@id': '#catwise_2020.sigra'
+    datatype: float
+    description: sigra
+    mysql:datatype: FLOAT
+  - name: sigdec
+    '@id': '#catwise_2020.sigdec'
+    datatype: float
+    description: sigdec
+    mysql:datatype: FLOAT
+  - name: sigradec
+    '@id': '#catwise_2020.sigradec'
+    datatype: float
+    description: sigradec
+    mysql:datatype: FLOAT
+  - name: wx
+    '@id': '#catwise_2020.wx'
+    datatype: float
+    description: wx_
+    mysql:datatype: FLOAT
+  - name: wy
+    '@id': '#catwise_2020.wy'
+    datatype: float
+    description: wy_
+    mysql:datatype: FLOAT
+  - name: w1sky
+    '@id': '#catwise_2020.w1sky'
+    datatype: float
+    description: w1sky
+    mysql:datatype: FLOAT
+  - name: w1sigsk
+    '@id': '#catwise_2020.w1sigsk'
+    datatype: float
+    description: w1sigsk
+    mysql:datatype: FLOAT
+  - name: w1conf
+    '@id': '#catwise_2020.w1conf'
+    datatype: float
+    description: w1conf
+    mysql:datatype: FLOAT
+  - name: w2sky
+    '@id': '#catwise_2020.w2sky'
+    datatype: float
+    description: w2sky
+    mysql:datatype: FLOAT
+  - name: w2sigsk
+    '@id': '#catwise_2020.w2sigsk'
+    datatype: float
+    description: w2sigsk
+    mysql:datatype: FLOAT
+  - name: w2conf
+    '@id': '#catwise_2020.w2conf'
+    datatype: float
+    description: w2conf
+    mysql:datatype: FLOAT
+  - name: w1fitr
+    '@id': '#catwise_2020.w1fitr'
+    datatype: float
+    description: w1fitr
+    mysql:datatype: FLOAT
+  - name: w2fitr
+    '@id': '#catwise_2020.w2fitr'
+    datatype: float
+    description: w2fitr
+    mysql:datatype: FLOAT
+  - name: w1snr
+    '@id': '#catwise_2020.w1snr'
+    datatype: float
+    description: w1snr
+    mysql:datatype: FLOAT
+  - name: w2snr
+    '@id': '#catwise_2020.w2snr'
+    datatype: float
+    description: w2snr
+    mysql:datatype: FLOAT
+  - name: w1flux
+    '@id': '#catwise_2020.w1flux'
+    datatype: float
+    description: w1flux
+    mysql:datatype: FLOAT
+  - name: w1sigflux
+    '@id': '#catwise_2020.w1sigflux'
+    datatype: float
+    description: w1sigflux
+    mysql:datatype: FLOAT
+  - name: w2flux
+    '@id': '#catwise_2020.w2flux'
+    datatype: float
+    description: w2flux
+    mysql:datatype: FLOAT
+  - name: w2sigflux
+    '@id': '#catwise_2020.w2sigflux'
+    datatype: float
+    description: w2sigflux
+    mysql:datatype: FLOAT
+  - name: w1mpro
+    '@id': '#catwise_2020.w1mpro'
+    datatype: float
+    description: w1mpro
+    mysql:datatype: FLOAT
+  - name: w1sigmpro
+    '@id': '#catwise_2020.w1sigmpro'
+    datatype: float
+    description: w1sigmpro
+    mysql:datatype: FLOAT
+  - name: w1rchi2
+    '@id': '#catwise_2020.w1rchi2'
+    datatype: float
+    description: w1rchi2
+    mysql:datatype: FLOAT
+  - name: w2mpro
+    '@id': '#catwise_2020.w2mpro'
+    datatype: float
+    description: w2mpro
+    mysql:datatype: FLOAT
+  - name: w2sigmpro
+    '@id': '#catwise_2020.w2sigmpro'
+    datatype: float
+    description: w2sigmpro
+    mysql:datatype: FLOAT
+  - name: w2rchi2
+    '@id': '#catwise_2020.w2rchi2'
+    datatype: float
+    description: w2rchi2
+    mysql:datatype: FLOAT
+  - name: rchi2
+    '@id': '#catwise_2020.rchi2'
+    datatype: float
+    description: rchi2
+    mysql:datatype: FLOAT
+  - name: nb
+    '@id': '#catwise_2020.nb'
+    datatype: int
+    description: nb_
+    mysql:datatype: INT
+  - name: na
+    '@id': '#catwise_2020.na'
+    datatype: int
+    description: na_
+    mysql:datatype: INT
+  - name: w1Sat
+    '@id': '#catwise_2020.w1Sat'
+    datatype: float
+    description: w1Sat
+    mysql:datatype: FLOAT
+  - name: w2Sat
+    '@id': '#catwise_2020.w2Sat'
+    datatype: float
+    description: w2Sat
+    mysql:datatype: FLOAT
+  - name: w1mag
+    '@id': '#catwise_2020.w1mag'
+    datatype: float
+    description: w1mag
+    mysql:datatype: FLOAT
+  - name: w1sigm
+    '@id': '#catwise_2020.w1sigm'
+    datatype: float
+    description: w1sigm
+    mysql:datatype: FLOAT
+  - name: w1flg
+    '@id': '#catwise_2020.w1flg'
+    datatype: int
+    description: w1flg
+    mysql:datatype: INT
+  - name: w1Cov
+    '@id': '#catwise_2020.w1Cov'
+    datatype: float
+    description: w1Cov
+    mysql:datatype: FLOAT
+  - name: w2mag
+    '@id': '#catwise_2020.w2mag'
+    datatype: float
+    description: w2mag
+    mysql:datatype: FLOAT
+  - name: w2sigm
+    '@id': '#catwise_2020.w2sigm'
+    datatype: float
+    description: w2sigm
+    mysql:datatype: FLOAT
+  - name: w2flg
+    '@id': '#catwise_2020.w2flg'
+    datatype: int
+    description: w2flg
+    mysql:datatype: INT
+  - name: w2Cov
+    '@id': '#catwise_2020.w2Cov'
+    datatype: float
+    description: w2Cov
+    mysql:datatype: FLOAT
+  - name: w1mag_1
+    '@id': '#catwise_2020.w1mag_1'
+    datatype: float
+    description: w1mag_1
+    mysql:datatype: FLOAT
+  - name: w1sigm_1
+    '@id': '#catwise_2020.w1sigm_1'
+    datatype: float
+    description: w1sigm_1
+    mysql:datatype: FLOAT
+  - name: w1flg_1
+    '@id': '#catwise_2020.w1flg_1'
+    datatype: int
+    description: w1flg_1
+    mysql:datatype: INT
+  - name: w2mag_1
+    '@id': '#catwise_2020.w2mag_1'
+    datatype: float
+    description: w2mag_1
+    mysql:datatype: FLOAT
+  - name: w2sigm_1
+    '@id': '#catwise_2020.w2sigm_1'
+    datatype: float
+    description: w2sigm_1
+    mysql:datatype: FLOAT
+  - name: w2flg_1
+    '@id': '#catwise_2020.w2flg_1'
+    datatype: int
+    description: w2flg_1
+    mysql:datatype: INT
+  - name: w1mag_2
+    '@id': '#catwise_2020.w1mag_2'
+    datatype: float
+    description: w1mag_2
+    mysql:datatype: FLOAT
+  - name: w1sigm_2
+    '@id': '#catwise_2020.w1sigm_2'
+    datatype: float
+    description: w1sigm_2
+    mysql:datatype: FLOAT
+  - name: w1flg_2
+    '@id': '#catwise_2020.w1flg_2'
+    datatype: int
+    description: w1flg_2
+    mysql:datatype: INT
+  - name: w2mag_2
+    '@id': '#catwise_2020.w2mag_2'
+    datatype: float
+    description: w2mag_2
+    mysql:datatype: FLOAT
+  - name: w2sigm_2
+    '@id': '#catwise_2020.w2sigm_2'
+    datatype: float
+    description: w2sigm_2
+    mysql:datatype: FLOAT
+  - name: w2flg_2
+    '@id': '#catwise_2020.w2flg_2'
+    datatype: int
+    description: w2flg_2
+    mysql:datatype: INT
+  - name: w1mag_3
+    '@id': '#catwise_2020.w1mag_3'
+    datatype: float
+    description: w1mag_3
+    mysql:datatype: FLOAT
+  - name: w1sigm_3
+    '@id': '#catwise_2020.w1sigm_3'
+    datatype: float
+    description: w1sigm_3
+    mysql:datatype: FLOAT
+  - name: w1flg_3
+    '@id': '#catwise_2020.w1flg_3'
+    datatype: int
+    description: w1flg_3
+    mysql:datatype: INT
+  - name: w2mag_3
+    '@id': '#catwise_2020.w2mag_3'
+    datatype: float
+    description: w2mag_3
+    mysql:datatype: FLOAT
+  - name: w2sigm_3
+    '@id': '#catwise_2020.w2sigm_3'
+    datatype: float
+    description: w2sigm_3
+    mysql:datatype: FLOAT
+  - name: w2flg_3
+    '@id': '#catwise_2020.w2flg_3'
+    datatype: int
+    description: w2flg_3
+    mysql:datatype: INT
+  - name: w1mag_4
+    '@id': '#catwise_2020.w1mag_4'
+    datatype: float
+    description: w1mag_4
+    mysql:datatype: FLOAT
+  - name: w1sigm_4
+    '@id': '#catwise_2020.w1sigm_4'
+    datatype: float
+    description: w1sigm_4
+    mysql:datatype: FLOAT
+  - name: w1flg_4
+    '@id': '#catwise_2020.w1flg_4'
+    datatype: int
+    description: w1flg_4
+    mysql:datatype: INT
+  - name: w2mag_4
+    '@id': '#catwise_2020.w2mag_4'
+    datatype: float
+    description: w2mag_4
+    mysql:datatype: FLOAT
+  - name: w2sigm_4
+    '@id': '#catwise_2020.w2sigm_4'
+    datatype: float
+    description: w2sigm_4
+    mysql:datatype: FLOAT
+  - name: w2flg_4
+    '@id': '#catwise_2020.w2flg_4'
+    datatype: int
+    description: w2flg_4
+    mysql:datatype: INT
+  - name: w1mag_5
+    '@id': '#catwise_2020.w1mag_5'
+    datatype: float
+    description: w1mag_5
+    mysql:datatype: FLOAT
+  - name: w1sigm_5
+    '@id': '#catwise_2020.w1sigm_5'
+    datatype: float
+    description: w1sigm_5
+    mysql:datatype: FLOAT
+  - name: w1flg_5
+    '@id': '#catwise_2020.w1flg_5'
+    datatype: int
+    description: w1flg_5
+    mysql:datatype: INT
+  - name: w2mag_5
+    '@id': '#catwise_2020.w2mag_5'
+    datatype: float
+    description: w2mag_5
+    mysql:datatype: FLOAT
+  - name: w2sigm_5
+    '@id': '#catwise_2020.w2sigm_5'
+    datatype: float
+    description: w2sigm_5
+    mysql:datatype: FLOAT
+  - name: w2flg_5
+    '@id': '#catwise_2020.w2flg_5'
+    datatype: int
+    description: w2flg_5
+    mysql:datatype: INT
+  - name: w1mag_6
+    '@id': '#catwise_2020.w1mag_6'
+    datatype: float
+    description: w1mag_6
+    mysql:datatype: FLOAT
+  - name: w1sigm_6
+    '@id': '#catwise_2020.w1sigm_6'
+    datatype: float
+    description: w1sigm_6
+    mysql:datatype: FLOAT
+  - name: w1flg_6
+    '@id': '#catwise_2020.w1flg_6'
+    datatype: int
+    description: w1flg_6
+    mysql:datatype: INT
+  - name: w2mag_6
+    '@id': '#catwise_2020.w2mag_6'
+    datatype: float
+    description: w2mag_6
+    mysql:datatype: FLOAT
+  - name: w2sigm_6
+    '@id': '#catwise_2020.w2sigm_6'
+    datatype: float
+    description: w2sigm_6
+    mysql:datatype: FLOAT
+  - name: w2flg_6
+    '@id': '#catwise_2020.w2flg_6'
+    datatype: int
+    description: w2flg_6
+    mysql:datatype: INT
+  - name: w1mag_7
+    '@id': '#catwise_2020.w1mag_7'
+    datatype: float
+    description: w1mag_7
+    mysql:datatype: FLOAT
+  - name: w1sigm_7
+    '@id': '#catwise_2020.w1sigm_7'
+    datatype: float
+    description: w1sigm_7
+    mysql:datatype: FLOAT
+  - name: w1flg_7
+    '@id': '#catwise_2020.w1flg_7'
+    datatype: int
+    description: w1flg_7
+    mysql:datatype: INT
+  - name: w2mag_7
+    '@id': '#catwise_2020.w2mag_7'
+    datatype: float
+    description: w2mag_7
+    mysql:datatype: FLOAT
+  - name: w2sigm_7
+    '@id': '#catwise_2020.w2sigm_7'
+    datatype: float
+    description: w2sigm_7
+    mysql:datatype: FLOAT
+  - name: w2flg_7
+    '@id': '#catwise_2020.w2flg_7'
+    datatype: int
+    description: w2flg_7
+    mysql:datatype: INT
+  - name: w1mag_8
+    '@id': '#catwise_2020.w1mag_8'
+    datatype: float
+    description: w1mag_8
+    mysql:datatype: FLOAT
+  - name: w1sigm_8
+    '@id': '#catwise_2020.w1sigm_8'
+    datatype: float
+    description: w1sigm_8
+    mysql:datatype: FLOAT
+  - name: w1flg_8
+    '@id': '#catwise_2020.w1flg_8'
+    datatype: int
+    description: w1flg_8
+    mysql:datatype: INT
+  - name: w2mag_8
+    '@id': '#catwise_2020.w2mag_8'
+    datatype: float
+    description: w2mag_8
+    mysql:datatype: FLOAT
+  - name: w2sigm_8
+    '@id': '#catwise_2020.w2sigm_8'
+    datatype: float
+    description: w2sigm_8
+    mysql:datatype: FLOAT
+  - name: w2flg_8
+    '@id': '#catwise_2020.w2flg_8'
+    datatype: int
+    description: w2flg_8
+    mysql:datatype: INT
+  - name: w1NM
+    '@id': '#catwise_2020.w1NM'
+    datatype: int
+    description: w1NM
+    mysql:datatype: INT
+  - name: w1M
+    '@id': '#catwise_2020.w1M'
+    datatype: int
+    description: w1M
+    mysql:datatype: INT
+  - name: w1magP
+    '@id': '#catwise_2020.w1magP'
+    datatype: float
+    description: w1magP
+    mysql:datatype: FLOAT
+  - name: w1sigP1
+    '@id': '#catwise_2020.w1sigP1'
+    datatype: float
+    description: w1sigP1
+    mysql:datatype: FLOAT
+  - name: w1sigP2
+    '@id': '#catwise_2020.w1sigP2'
+    datatype: float
+    description: w1sigP2
+    mysql:datatype: FLOAT
+  - name: w1k
+    '@id': '#catwise_2020.w1k'
+    datatype: float
+    description: w1k
+    mysql:datatype: FLOAT
+  - name: w1Ndf
+    '@id': '#catwise_2020.w1Ndf'
+    datatype: int
+    description: w1Ndf
+    mysql:datatype: INT
+  - name: w1mLQ
+    '@id': '#catwise_2020.w1mLQ'
+    datatype: float
+    description: w1mLQ
+    mysql:datatype: FLOAT
+  - name: w1mJDmin
+    '@id': '#catwise_2020.w1mJDmin'
+    datatype: double
+    description: w1mJDmin
+    mysql:datatype: DOUBLE
+  - name: w1mJDmax
+    '@id': '#catwise_2020.w1mJDmax'
+    datatype: double
+    description: w1mJDmax
+    mysql:datatype: DOUBLE
+  - name: w1mJDmea
+    '@id': '#catwise_2020.w1mJDmea'
+    datatype: double
+    description: w1mJDmea
+    mysql:datatype: DOUBLE
+  - name: w2NM
+    '@id': '#catwise_2020.w2NM'
+    datatype: int
+    description: w2NM
+    mysql:datatype: INT
+  - name: w2M
+    '@id': '#catwise_2020.w2M'
+    datatype: int
+    description: w2M
+    mysql:datatype: INT
+  - name: w2magP
+    '@id': '#catwise_2020.w2magP'
+    datatype: float
+    description: w2magP
+    mysql:datatype: FLOAT
+  - name: w2sigP1
+    '@id': '#catwise_2020.w2sigP1'
+    datatype: float
+    description: w2sigP1
+    mysql:datatype: FLOAT
+  - name: w2sigP2
+    '@id': '#catwise_2020.w2sigP2'
+    datatype: float
+    description: w2sigP2
+    mysql:datatype: FLOAT
+  - name: w2k
+    '@id': '#catwise_2020.w2k'
+    datatype: float
+    description: w2k
+    mysql:datatype: FLOAT
+  - name: w2Ndf
+    '@id': '#catwise_2020.w2Ndf'
+    datatype: int
+    description: w2Ndf
+    mysql:datatype: INT
+  - name: w2mLQ
+    '@id': '#catwise_2020.w2mLQ'
+    datatype: float
+    description: w2mLQ
+    mysql:datatype: FLOAT
+  - name: w2mJDmin
+    '@id': '#catwise_2020.w2mJDmin'
+    datatype: double
+    description: w2mJDmin
+    mysql:datatype: DOUBLE
+  - name: w2mJDmax
+    '@id': '#catwise_2020.w2mJDmax'
+    datatype: double
+    description: w2mJDmax
+    mysql:datatype: DOUBLE
+  - name: w2mJDmean
+    '@id': '#catwise_2020.w2mJDmean'
+    datatype: double
+    description: w2mJDmean
+    mysql:datatype: DOUBLE
+  - name: rho12
+    '@id': '#catwise_2020.rho12'
+    datatype: int
+    description: rho12
+    mysql:datatype: INT
+  - name: q12
+    '@id': '#catwise_2020.q12'
+    datatype: int
+    description: q12
+    mysql:datatype: INT
+  - name: nIters
+    '@id': '#catwise_2020.nIters'
+    datatype: int
+    description: nIters
+    mysql:datatype: INT
+  - name: nSteps
+    '@id': '#catwise_2020.nSteps'
+    datatype: int
+    description: nSteps
+    mysql:datatype: INT
+  - name: mdetID
+    '@id': '#catwise_2020.mdetID'
+    datatype: int
+    description: mdetID
+    mysql:datatype: INT
+  - name: p1
+    '@id': '#catwise_2020.p1'
+    datatype: float
+    description: p1_
+    mysql:datatype: FLOAT
+  - name: p2
+    '@id': '#catwise_2020.p2'
+    datatype: float
+    description: p2_
+    mysql:datatype: FLOAT
+  - name: MeanObsMJD
+    '@id': '#catwise_2020.MeanObsMJD'
+    datatype: double
+    description: MeanObsMJD
+    mysql:datatype: DOUBLE
+  - name: ra_pm
+    '@id': '#catwise_2020.ra_pm'
+    datatype: double
+    description: ra_pm
+    mysql:datatype: DOUBLE
+  - name: dec_pm
+    '@id': '#catwise_2020.dec_pm'
+    datatype: double
+    description: dec_pm
+    mysql:datatype: DOUBLE
+  - name: sigra_pm
+    '@id': '#catwise_2020.sigra_pm'
+    datatype: float
+    description: sigra_pm
+    mysql:datatype: FLOAT
+  - name: sigdec_pm
+    '@id': '#catwise_2020.sigdec_pm'
+    datatype: float
+    description: sigdec_pm
+    mysql:datatype: FLOAT
+  - name: sigradec_pm
+    '@id': '#catwise_2020.sigradec_pm'
+    datatype: float
+    description: sigradec_pm
+    mysql:datatype: FLOAT
+  - name: PMRA
+    '@id': '#catwise_2020.PMRA'
+    datatype: float
+    description: PMRA
+    mysql:datatype: FLOAT
+  - name: PMDec
+    '@id': '#catwise_2020.PMDec'
+    datatype: float
+    description: PMDec
+    mysql:datatype: FLOAT
+  - name: sigPMRA
+    '@id': '#catwise_2020.sigPMRA'
+    datatype: float
+    description: sigPMRA
+    mysql:datatype: FLOAT
+  - name: sigPMDec
+    '@id': '#catwise_2020.sigPMDec'
+    datatype: float
+    description: sigPMDec
+    mysql:datatype: FLOAT
+  - name: w1snr_pm
+    '@id': '#catwise_2020.w1snr_pm'
+    datatype: float
+    description: w1snr_pm
+    mysql:datatype: FLOAT
+  - name: w2snr_pm
+    '@id': '#catwise_2020.w2snr_pm'
+    datatype: float
+    description: w2snr_pm
+    mysql:datatype: FLOAT
+  - name: w1flux_pm
+    '@id': '#catwise_2020.w1flux_pm'
+    datatype: float
+    description: w1flux_pm
+    mysql:datatype: FLOAT
+  - name: w1sigflux_pm
+    '@id': '#catwise_2020.w1sigflux_pm'
+    datatype: float
+    description: w1sigflux_pm
+    mysql:datatype: FLOAT
+  - name: w2flux_pm
+    '@id': '#catwise_2020.w2flux_pm'
+    datatype: float
+    description: w2flux_pm
+    mysql:datatype: FLOAT
+  - name: w2sigflux_pm
+    '@id': '#catwise_2020.w2sigflux_pm'
+    datatype: float
+    description: w2sigflux_pm
+    mysql:datatype: FLOAT
+  - name: w1mpro_pm
+    '@id': '#catwise_2020.w1mpro_pm'
+    datatype: float
+    description: w1mpro_pm
+    mysql:datatype: FLOAT
+  - name: w1sigmpro_pm
+    '@id': '#catwise_2020.w1sigmpro_pm'
+    datatype: float
+    description: w1sigmpro_pm
+    mysql:datatype: FLOAT
+  - name: w1rchi2_pm
+    '@id': '#catwise_2020.w1rchi2_pm'
+    datatype: float
+    description: w1rchi2_pm
+    mysql:datatype: FLOAT
+  - name: w2mpro_pm
+    '@id': '#catwise_2020.w2mpro_pm'
+    datatype: float
+    description: w2mpro_pm
+    mysql:datatype: FLOAT
+  - name: w2sigmpro_pm
+    '@id': '#catwise_2020.w2sigmpro_pm'
+    datatype: float
+    description: w2sigmpro_pm
+    mysql:datatype: FLOAT
+  - name: w2rchi2_pm
+    '@id': '#catwise_2020.w2rchi2_pm'
+    datatype: float
+    description: w2rchi2_pm
+    mysql:datatype: FLOAT
+  - name: rchi2_pm
+    '@id': '#catwise_2020.rchi2_pm'
+    datatype: float
+    description: rchi2_pm
+    mysql:datatype: FLOAT
+  - name: pmcode
+    '@id': '#catwise_2020.pmcode'
+    datatype: string
+    description: pmcode
+    length: 5
+    mysql:datatype: VARCHAR(5)
+    votable:arraysize: '*'
+  - name: nIters_pm
+    '@id': '#catwise_2020.nIters_pm'
+    datatype: int
+    description: nIters_pm
+    mysql:datatype: INT
+  - name: nSteps_pm
+    '@id': '#catwise_2020.nSteps_pm'
+    datatype: int
+    description: nSteps_pm
+    mysql:datatype: INT
+  - name: dist
+    '@id': '#catwise_2020.dist'
+    datatype: float
+    description: dist
+    mysql:datatype: FLOAT
+  - name: dw1mag
+    '@id': '#catwise_2020.dw1mag'
+    datatype: float
+    description: dw1mag
+    mysql:datatype: FLOAT
+  - name: rch2w1
+    '@id': '#catwise_2020.rch2w1'
+    datatype: float
+    description: rch2w1
+    mysql:datatype: FLOAT
+  - name: dw2mag
+    '@id': '#catwise_2020.dw2mag'
+    datatype: float
+    description: dw2mag
+    mysql:datatype: FLOAT
+  - name: rch2w2
+    '@id': '#catwise_2020.rch2w2'
+    datatype: float
+    description: rch2w2
+    mysql:datatype: FLOAT
+  - name: elon_avg
+    '@id': '#catwise_2020.elon_avg'
+    datatype: double
+    description: elon_avg
+    mysql:datatype: DOUBLE
+  - name: elonSig
+    '@id': '#catwise_2020.elonSig'
+    datatype: float
+    description: elonSig
+    mysql:datatype: FLOAT
+  - name: elat_avg
+    '@id': '#catwise_2020.elat_avg'
+    datatype: double
+    description: elat_avg
+    mysql:datatype: DOUBLE
+  - name: elatSig
+    '@id': '#catwise_2020.elatSig'
+    datatype: float
+    description: elatSig
+    mysql:datatype: FLOAT
+  - name: Delon
+    '@id': '#catwise_2020.Delon'
+    datatype: float
+    description: Delon
+    mysql:datatype: FLOAT
+  - name: DelonSig
+    '@id': '#catwise_2020.DelonSig'
+    datatype: float
+    description: DelonSig
+    mysql:datatype: FLOAT
+  - name: Delat
+    '@id': '#catwise_2020.Delat'
+    datatype: float
+    description: Delat
+    mysql:datatype: FLOAT
+  - name: DelatSig
+    '@id': '#catwise_2020.DelatSig'
+    datatype: float
+    description: DelatSig
+    mysql:datatype: FLOAT
+  - name: DelonSNR
+    '@id': '#catwise_2020.DelonSNR'
+    datatype: float
+    description: DelonSNR
+    mysql:datatype: FLOAT
+  - name: DelatSNR
+    '@id': '#catwise_2020.DelatSNR'
+    datatype: float
+    description: DelatSNR
+    mysql:datatype: FLOAT
+  - name: chi2pmra
+    '@id': '#catwise_2020.chi2pmra'
+    datatype: float
+    description: chi2pmra
+    mysql:datatype: FLOAT
+  - name: chi2pmdec
+    '@id': '#catwise_2020.chi2pmdec'
+    datatype: float
+    description: chi2pmdec
+    mysql:datatype: FLOAT
+  - name: ka
+    '@id': '#catwise_2020.ka'
+    datatype: int
+    description: ka_
+    mysql:datatype: INT
+  - name: k1
+    '@id': '#catwise_2020.k1'
+    datatype: int
+    description: k1_
+    mysql:datatype: INT
+  - name: k2
+    '@id': '#catwise_2020.k2'
+    datatype: int
+    description: k2_
+    mysql:datatype: INT
+  - name: km
+    '@id': '#catwise_2020.km'
+    datatype: int
+    description: km_
+    mysql:datatype: INT
+  - name: par_pm
+    '@id': '#catwise_2020.par_pm'
+    datatype: float
+    description: par_pm
+    mysql:datatype: FLOAT
+  - name: par_pmSig
+    '@id': '#catwise_2020.par_pmSig'
+    datatype: float
+    description: par_pmSig
+    mysql:datatype: FLOAT
+  - name: par_stat
+    '@id': '#catwise_2020.par_stat'
+    datatype: float
+    description: par_stat
+    mysql:datatype: FLOAT
+  - name: par_sigma
+    '@id': '#catwise_2020.par_sigma'
+    datatype: float
+    description: par_sigma
+    mysql:datatype: FLOAT
+  - name: dist_x
+    '@id': '#catwise_2020.dist_x'
+    datatype: float
+    description: dist_x
+    mysql:datatype: FLOAT
+  - name: cc_flags
+    '@id': '#catwise_2020.cc_flags'
+    datatype: string
+    description: cc_flags
+    length: 16
+    mysql:datatype: VARCHAR(16)
+    votable:arraysize: '*'
+  - name: w1cc_map
+    '@id': '#catwise_2020.w1cc_map'
+    datatype: int
+    description: w1cc_map
+    mysql:datatype: INT
+  - name: w1cc_map_str
+    '@id': '#catwise_2020.w1cc_map_str'
+    datatype: string
+    description: w1cc_map_str
+    length: 20
+    mysql:datatype: VARCHAR(20)
+    votable:arraysize: '*'
+  - name: w2cc_map
+    '@id': '#catwise_2020.w2cc_map'
+    datatype: int
+    description: w2cc_map
+    mysql:datatype: INT
+  - name: w2cc_map_str
+    '@id': '#catwise_2020.w2cc_map_str'
+    datatype: string
+    description: w2cc_map_str
+    length: 20
+    mysql:datatype: VARCHAR(20)
+    votable:arraysize: '*'
+  - name: n_aw
+    '@id': '#catwise_2020.n_aw'
+    datatype: int
+    description: n_aw
+    mysql:datatype: INT
+  - name: ab_flags
+    '@id': '#catwise_2020.ab_flags'
+    datatype: string
+    description: ab_flags
+    length: 9
+    mysql:datatype: VARCHAR(9)
+    votable:arraysize: '*'
+  - name: w1ab_map
+    '@id': '#catwise_2020.w1ab_map'
+    datatype: int
+    description: w1ab_map
+    mysql:datatype: INT
+  - name: w1ab_map_str
+    '@id': '#catwise_2020.w1ab_map_str'
+    datatype: string
+    description: w1ab_map_str
+    length: 13
+    mysql:datatype: VARCHAR(13)
+    votable:arraysize: '*'
+  - name: w2ab_map
+    '@id': '#catwise_2020.w2ab_map'
+    datatype: int
+    description: w2ab_map
+    mysql:datatype: INT
+  - name: w2ab_map_str
+    '@id': '#catwise_2020.w2ab_map_str'
+    datatype: string
+    description: w2ab_map_str
+    length: 13
+    mysql:datatype: VARCHAR(13)
+    votable:arraysize: '*'
+  - name: glon
+    '@id': '#catwise_2020.glon'
+    datatype: double
+    description: glon
+    mysql:datatype: DOUBLE
+  - name: glat
+    '@id': '#catwise_2020.glat'
+    datatype: double
+    description: glat
+    mysql:datatype: DOUBLE
+  - name: elon
+    '@id': '#catwise_2020.elon'
+    datatype: double
+    description: elon
+    mysql:datatype: DOUBLE
+  - name: elat
+    '@id': '#catwise_2020.elat'
+    datatype: double
+    description: elat
+    mysql:datatype: DOUBLE
+  - name: unwise_objid
+    '@id': '#catwise_2020.unwise_objid'
+    datatype: string
+    description: unwise_objid
+    length: 20
+    mysql:datatype: VARCHAR(20)
+    votable:arraysize: '*'
+  - name: cx
+    '@id': '#catwise_2020.cx'
+    datatype: double
+    description: cx_
+    mysql:datatype: DOUBLE
+  - name: cy
+    '@id': '#catwise_2020.cy'
+    datatype: double
+    description: cy_
+    mysql:datatype: DOUBLE
+  - name: cz
+    '@id': '#catwise_2020.cz'
+    datatype: double
+    description: cz_
+    mysql:datatype: DOUBLE
+  - name: htmID
+    '@id': '#catwise_2020.htmID'
+    datatype: long
+    description: htmID
+    mysql:datatype: BIGINT
+  - name: cntr
+    '@id': '#catwise_2020.cntr'
+    datatype: int
+    description: cntr
+    mysql:datatype: INT
+  - name: chunkId
+    '@id': '#catwise_2020.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#catwise_2020.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL

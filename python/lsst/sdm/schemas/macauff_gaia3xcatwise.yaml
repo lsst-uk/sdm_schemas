@@ -1,0 +1,633 @@
+name: macauff_gaia3xcatwise
+'@id': '#macauff_gaia3xcatwise'
+description: Database macauff_gaia3xcatwise.  Match and non-match table for macauff cross-matches of Gaia DR3 and CatWISE 2020.
+tables:
+- name: catwise_nonmatches_astro_only
+  '@id': '#catwise_nonmatches_astro_only'
+  description: Objects in CatWISE2020 with no counterpart in the Gaia DR3 catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: cntr
+    '@id': '#catwise_nonmatches_astro_only.cntr'
+    datatype: long
+    description: The object integer identifier from the CatWISE 2020 catalogue.
+    mysql:datatype: BIGINT
+  - name: source_name
+    '@id': '#catwise_nonmatches_astro_only.source_name'
+    datatype: string
+    description: The object name from the CatWISE 2020 catalogue.
+    length: 21
+    mysql:datatype: VARCHAR(21)
+    votable:arraysize: '*'
+  - name: catwise_ra
+    '@id': '#catwise_nonmatches_astro_only.catwise_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the CatWISE 2020 catalogue.
+    mysql:datatype: DOUBLE
+  - name: catwise_dec
+    '@id': '#catwise_nonmatches_astro_only.catwise_dec'
+    datatype: double
+    description: CatWISE 2020 Declination.
+    mysql:datatype: DOUBLE
+  - name: w1
+    '@id': '#catwise_nonmatches_astro_only.w1'
+    datatype: float
+    description: W1 magnitude from CatWISE 2020.
+    mysql:datatype: float
+  - name: w2
+    '@id': '#catwise_nonmatches_astro_only.w2'
+    datatype: float
+    description: W2 magnitude from CatWISE 2020.
+    mysql:datatype: float
+  - name: match_p
+    '@id': '#catwise_nonmatches_astro_only.match_p'
+    datatype: double
+    description: Overall probability that the CatWISE source does not have a corresponding Gaia DR3 detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#catwise_nonmatches_astro_only.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched Gaia object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#catwise_nonmatches_astro_only.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the CatWISE object and the nearest non-matched
+      Gaia source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#catwise_nonmatches_astro_only.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the CatWISE object and the nearest non-matched
+      Gaia source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: catwise_avg_cont
+    '@id': '#catwise_nonmatches_astro_only.catwise_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated CatWISE PSFs perturbation component
+      of the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: catwise_fit_sig
+    '@id': '#catwise_nonmatches_astro_only.catwise_fit_sig'
+    datatype: double
+    description: Re-derived CatWISE astrometric uncertainty, based on ensemble neighbour separations as
+      a function of magnitude and quoted astrometric precision.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#catwise_nonmatches_astro_only.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#catwise_nonmatches_astro_only.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: catwise_nonmatches_astro_photo
+  '@id': '#catwise_nonmatches_astro_photo'
+  description: Objects in CatWISE2020 with no counterpart in the Gaia DR3 catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: cntr
+    '@id': '#catwise_nonmatches_astro_photo.cntr'
+    datatype: long
+    description: The object integer identifier from the CatWISE 2020 catalogue.
+    mysql:datatype: BIGINT
+  - name: source_name
+    '@id': '#catwise_nonmatches_astro_photo.source_name'
+    datatype: string
+    description: The object name from the CatWISE 2020 catalogue.
+    length: 21
+    mysql:datatype: VARCHAR(21)
+    votable:arraysize: '*'
+  - name: catwise_ra
+    '@id': '#catwise_nonmatches_astro_photo.catwise_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the CatWISE 2020 catalogue.
+    mysql:datatype: DOUBLE
+  - name: catwise_dec
+    '@id': '#catwise_nonmatches_astro_photo.catwise_dec'
+    datatype: double
+    description: CatWISE 2020 Declination.
+    mysql:datatype: DOUBLE
+  - name: w1
+    '@id': '#catwise_nonmatches_astro_photo.w1'
+    datatype: float
+    description: W1 magnitude from CatWISE 2020.
+    mysql:datatype: float
+  - name: w2
+    '@id': '#catwise_nonmatches_astro_photo.w2'
+    datatype: float
+    description: W2 magnitude from CatWISE 2020.
+    mysql:datatype: float
+  - name: match_p
+    '@id': '#catwise_nonmatches_astro_photo.match_p'
+    datatype: double
+    description: Overall probability that the CatWISE source does not have a corresponding Gaia DR3 detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#catwise_nonmatches_astro_photo.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched Gaia object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#catwise_nonmatches_astro_photo.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the CatWISE object and the nearest non-matched
+      Gaia source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#catwise_nonmatches_astro_photo.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the CatWISE object and the nearest non-matched
+      Gaia source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: catwise_avg_cont
+    '@id': '#catwise_nonmatches_astro_photo.catwise_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated CatWISE PSFs perturbation component
+      of the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: catwise_fit_sig
+    '@id': '#catwise_nonmatches_astro_photo.catwise_fit_sig'
+    datatype: double
+    description: Re-derived CatWISE astrometric uncertainty, based on ensemble neighbour separations as
+      a function of magnitude and quoted astrometric precision.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#catwise_nonmatches_astro_photo.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#catwise_nonmatches_astro_photo.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: gaia_nonmatches_astro_only
+  '@id': '#gaia_nonmatches_astro_only'
+  description: Objects in Gaia DR3 with no counterpart in the CatWISE2020 catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: source_id
+    '@id': '#gaia_nonmatches_astro_only.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID.
+    mysql:datatype: BIGINT
+  - name: designation
+    '@id': '#gaia_nonmatches_astro_only.designation'
+    datatype: string
+    description: gaia designation
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#gaia_nonmatches_astro_only.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#gaia_nonmatches_astro_only.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#gaia_nonmatches_astro_only.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: float
+  - name: g
+    '@id': '#gaia_nonmatches_astro_only.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: float
+  - name: rp
+    '@id': '#gaia_nonmatches_astro_only.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: float
+  - name: match_p
+    '@id': '#gaia_nonmatches_astro_only.match_p'
+    datatype: double
+    description: Overall probability that the Gaia DR3 source does not have a corresponding catWISE detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#gaia_nonmatches_astro_only.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched Gaia object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#gaia_nonmatches_astro_only.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the Gaia DR3 object and the nearest non-matched
+      catWISE source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#gaia_nonmatches_astro_only.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the Gaia DR3 object and the nearest non-matched
+      catWISE source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#gaia_nonmatches_astro_only.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#gaia_nonmatches_astro_only.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#gaia_nonmatches_astro_only.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: gaia_nonmatches_astro_photo
+  '@id': '#gaia_nonmatches_astro_photo'
+  description: Objects in Gaia DR3 with no counterpart in the CatWISE2020 catalogue, with derived columns such as match probability and simulated flux contamination.
+  columns:
+  - name: source_id
+    '@id': '#gaia_nonmatches_astro_photo.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID.
+    mysql:datatype: BIGINT
+  - name: designation
+    '@id': '#gaia_nonmatches_astro_photo.designation'
+    datatype: string
+    description: gaia designation
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#gaia_nonmatches_astro_photo.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#gaia_nonmatches_astro_photo.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#gaia_nonmatches_astro_photo.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: float
+  - name: g
+    '@id': '#gaia_nonmatches_astro_photo.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: float
+  - name: rp
+    '@id': '#gaia_nonmatches_astro_photo.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: float
+  - name: match_p
+    '@id': '#gaia_nonmatches_astro_photo.match_p'
+    datatype: double
+    description: Overall probability that the Gaia DR3 source does not have a corresponding catWISE detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_separation
+    '@id': '#gaia_nonmatches_astro_photo.nnm_separation'
+    datatype: double
+    description: On-sky distance to the nearest non-matched Gaia object, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: nnm_eta
+    '@id': '#gaia_nonmatches_astro_photo.nnm_eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of the Gaia DR3 object and the nearest non-matched
+      catWISE source, as described by equation 37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: nnm_xi
+    '@id': '#gaia_nonmatches_astro_photo.nnm_xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of the Gaia DR3 object and the nearest non-matched
+      catWISE source, as described by equation 38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#gaia_nonmatches_astro_photo.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#gaia_nonmatches_astro_photo.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#gaia_nonmatches_astro_photo.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: matches_astro_only
+  '@id': '#matches_astro_only'
+  description: Counterpart associations between Gaia and WISE, as well as derived values from the cross-match process such as match probability and contamination flux.
+  columns:
+  - name: source_id
+    '@id': '#matches_astro_only.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID.
+    mysql:datatype: BIGINT
+  - name: gaia_designation
+    '@id': '#matches_astro_only.gaia_designation'
+    datatype: string
+    description: gaia_designation
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#matches_astro_only.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#matches_astro_only.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#matches_astro_only.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: FLOAT
+  - name: g
+    '@id': '#matches_astro_only.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: FLOAT
+  - name: rp
+    '@id': '#matches_astro_only.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: FLOAT
+  - name: cntr
+    '@id': '#matches_astro_only.cntr'
+    datatype: long
+    description: The object integer identifier from the CatWISE 2020 catalogue.
+    mysql:datatype: BIGINT
+  - name: source_name
+    '@id': '#matches_astro_only.source_name'
+    datatype: string
+    description: The object name from the CatWISE 2020 catalogue.
+    length: 21
+    mysql:datatype: VARCHAR(21)
+    votable:arraysize: '*'
+  - name: catwise_ra
+    '@id': '#matches_astro_only.catwise_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the CatWISE 2020 catalogue.
+    mysql:datatype: DOUBLE
+  - name: catwise_dec
+    '@id': '#matches_astro_only.catwise_dec'
+    datatype: double
+    description: CatWISE 2020 Declination.
+    mysql:datatype: DOUBLE
+  - name: w1
+    '@id': '#matches_astro_only.w1'
+    datatype: float
+    description: W1 magnitude from CatWISE 2020.
+    mysql:datatype: FLOAT
+  - name: w2
+    '@id': '#matches_astro_only.w2'
+    datatype: float
+    description: W2 magnitude from CatWISE 2020.
+    mysql:datatype: FLOAT
+  - name: match_p
+    '@id': '#matches_astro_only.match_p'
+    datatype: double
+    description: Overall probability that the Gaia DR3 and CatWISE sources are detections of the same object, as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: separation
+    '@id': '#matches_astro_only.separation'
+    datatype: double
+    description: On-sky distance between the two detections, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: eta
+    '@id': '#matches_astro_only.eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of Gaia DR3-CatWISE match, as described by equation
+      37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: xi
+    '@id': '#matches_astro_only.xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of Gaia DR3-CatWISE match, as described by equation
+      38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#matches_astro_only.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: catwise_avg_cont
+    '@id': '#matches_astro_only.catwise_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated CatWISE PSFs perturbation component
+      of the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f1
+    '@id': '#matches_astro_only.gaia_cont_f1'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 1% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f10
+    '@id': '#matches_astro_only.gaia_cont_f10'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 10% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: catwise_cont_f1
+    '@id': '#matches_astro_only.catwise_cont_f1'
+    datatype: double
+    description: Probability of CatWISE source having contaminant of at least 1% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: catwise_cont_f10
+    '@id': '#matches_astro_only.catwise_cont_f10'
+    datatype: double
+    description: Probability of CatWISE source having contaminant of at least 10% relative flux given
+      its separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor
+      (2018b).
+    mysql:datatype: DOUBLE
+  - name: catwise_fit_sig
+    '@id': '#matches_astro_only.catwise_fit_sig'
+    datatype: double
+    description: Re-derived CatWISE astrometric uncertainty, based on ensemble neighbour separations as
+      a function of magnitude and quoted astrometric precision.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#matches_astro_only.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#matches_astro_only.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: flags
+    '@id': '#matches_astro_only.flags'
+    datatype: int
+    description: flags
+    mysql:datatype: INT UNSIGNED NOT NULL
+- name: matches_astro_photo
+  '@id': '#matches_astro_photo'
+  description: Counterpart associations between Gaia and WISE, as well as derived values from the cross-match process such as match probability and contamination flux.
+  columns:
+  - name: source_id
+    '@id': '#matches_astro_photo.source_id'
+    datatype: long
+    description: The Gaia DR3 object ID.
+    mysql:datatype: BIGINT
+  - name: gaia_designation
+    '@id': '#matches_astro_photo.gaia_designation'
+    datatype: string
+    description: gaia_designation
+    length: 32
+    mysql:datatype: VARCHAR(32)
+    votable:arraysize: '*'
+  - name: gaia_ra
+    '@id': '#matches_astro_photo.gaia_ra'
+    datatype: double
+    description: Right Ascension of the Gaia DR3 source.
+    mysql:datatype: DOUBLE
+  - name: gaia_dec
+    '@id': '#matches_astro_photo.gaia_dec'
+    datatype: double
+    description: The Gaia DR3 declination.
+    mysql:datatype: DOUBLE
+  - name: bp
+    '@id': '#matches_astro_photo.bp'
+    datatype: float
+    description: The BP magnitude, from Gaia DR3.
+    mysql:datatype: FLOAT
+  - name: g
+    '@id': '#matches_astro_photo.g'
+    datatype: float
+    description: The Gaia DR3 G magnitude.
+    mysql:datatype: FLOAT
+  - name: rp
+    '@id': '#matches_astro_photo.rp'
+    datatype: float
+    description: The Gaia DR3 RP magnitude.
+    mysql:datatype: FLOAT
+  - name: cntr
+    '@id': '#matches_astro_photo.cntr'
+    datatype: long
+    description: The object integer identifier from the CatWISE 2020 catalogue.
+    mysql:datatype: BIGINT
+  - name: source_name
+    '@id': '#matches_astro_photo.source_name'
+    datatype: string
+    description: The object name from the CatWISE 2020 catalogue.
+    length: 21
+    mysql:datatype: VARCHAR(21)
+    votable:arraysize: '*'
+  - name: catwise_ra
+    '@id': '#matches_astro_photo.catwise_ra'
+    datatype: double
+    description: Right Ascension of the object as quoted by the CatWISE 2020 catalogue.
+    mysql:datatype: DOUBLE
+  - name: catwise_dec
+    '@id': '#matches_astro_photo.catwise_dec'
+    datatype: double
+    description: CatWISE 2020 Declination.
+    mysql:datatype: DOUBLE
+  - name: w1
+    '@id': '#matches_astro_photo.w1'
+    datatype: float
+    description: W1 magnitude from CatWISE 2020.
+    mysql:datatype: FLOAT
+  - name: w2
+    '@id': '#matches_astro_photo.w2'
+    datatype: float
+    description: W2 magnitude from CatWISE 2020.
+    mysql:datatype: FLOAT
+  - name: match_p
+    '@id': '#matches_astro_photo.match_p'
+    datatype: double
+    description: Overall probability that the CatWISE source does not have a corresponding Gaia DR3 detection,
+      as given by equation 26 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: separation
+    '@id': '#matches_astro_photo.separation'
+    datatype: double
+    description: On-sky distance between the two detections, in arcseconds.
+    mysql:datatype: DOUBLE
+  - name: eta
+    '@id': '#matches_astro_photo.eta'
+    datatype: double
+    description: Photometric logarithmic likelihood ratio of Gaia DR3-CatWISE match, as described by equation
+      37 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: xi
+    '@id': '#matches_astro_photo.xi'
+    datatype: double
+    description: Astrometric logarithmic likelihood ratio of Gaia DR3-CatWISE match, as described by equation
+      38 of Wilson & Naylor (2018a).
+    mysql:datatype: DOUBLE
+  - name: gaia_avg_cont
+    '@id': '#matches_astro_photo.gaia_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated Gaia PSFs perturbation component of
+      the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: catwise_avg_cont
+    '@id': '#matches_astro_photo.catwise_avg_cont'
+    datatype: double
+    description: Mean contaminating relative flux within simulated CatWISE PSFs perturbation component
+      of the Astrometric Uncertainty Function at the local density and magnitude of the source.
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f1
+    '@id': '#matches_astro_photo.gaia_cont_f1'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 1% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: gaia_cont_f10
+    '@id': '#matches_astro_photo.gaia_cont_f10'
+    datatype: double
+    description: Probability of Gaia source having contaminant of at least 10% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: catwise_cont_f1
+    '@id': '#matches_astro_photo.catwise_cont_f1'
+    datatype: double
+    description: Probability of CatWISE source having contaminant of at least 1% relative flux given its
+      separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor (2018b).
+    mysql:datatype: DOUBLE
+  - name: catwise_cont_f10
+    '@id': '#matches_astro_photo.catwise_cont_f10'
+    datatype: double
+    description: Probability of CatWISE source having contaminant of at least 10% relative flux given
+      its separation from its corresponding Gaia detection, as given by equation 12 of Wilson & Naylor
+      (2018b).
+    mysql:datatype: DOUBLE
+  - name: catwise_fit_sig
+    '@id': '#matches_astro_photo.catwise_fit_sig'
+    datatype: double
+    description: Re-derived CatWISE astrometric uncertainty, based on ensemble neighbour separations as
+      a function of magnitude and quoted astrometric precision.
+    mysql:datatype: DOUBLE
+  - name: chunkId
+    '@id': '#matches_astro_photo.chunkId'
+    datatype: int
+    description: chunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: subChunkId
+    '@id': '#matches_astro_photo.subChunkId'
+    datatype: int
+    description: subChunkId
+    mysql:datatype: INT UNSIGNED NOT NULL
+  - name: flags
+    '@id': '#matches_astro_photo.flags'
+    datatype: int
+    description: flags
+    mysql:datatype: INT UNSIGNED NOT NULL
