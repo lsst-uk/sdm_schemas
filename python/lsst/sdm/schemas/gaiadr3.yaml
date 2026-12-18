@@ -194,14 +194,14 @@ tables:
     mysql:datatype: FLOAT
   - name: astrometric_params_solved
     '@id': '#gaia_source.astrometric_params_solved'
-    datatype: byte
+    datatype: int
     description: astrometric_params_solved
-    mysql:datatype: TINYINT
+    mysql:datatype: TINYINT(1)
   - name: astrometric_primary_flag
     '@id': '#gaia_source.astrometric_primary_flag'
-    datatype: byte
+    datatype: boolean
     description: astrometric_primary_flag
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: nu_eff_used_in_astrometry
     '@id': '#gaia_source.nu_eff_used_in_astrometry'
     datatype: float
@@ -284,14 +284,14 @@ tables:
     mysql:datatype: FLOAT
   - name: ipd_frac_multi_peak
     '@id': '#gaia_source.ipd_frac_multi_peak'
-    datatype: byte
+    datatype: int
     description: ipd_frac_multi_peak
-    mysql:datatype: TINYINT
+    mysql:datatype: TINYINT(1)
   - name: ipd_frac_odd_win
     '@id': '#gaia_source.ipd_frac_odd_win'
-    datatype: byte
+    datatype: int
     description: ipd_frac_odd_win
-    mysql:datatype: TINYINT
+    mysql:datatype: TINYINT(1)
   - name: ruwe
     '@id': '#gaia_source.ruwe'
     datatype: float
@@ -339,9 +339,9 @@ tables:
     mysql:datatype: FLOAT
   - name: duplicated_source
     '@id': '#gaia_source.duplicated_source'
-    datatype: byte
+    datatype: boolean
     description: duplicated_source
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: phot_g_n_obs
     '@id': '#gaia_source.phot_g_n_obs'
     datatype: short
@@ -444,9 +444,9 @@ tables:
     mysql:datatype: SMALLINT
   - name: phot_proc_mode
     '@id': '#gaia_source.phot_proc_mode'
-    datatype: byte
+    datatype: int
     description: phot_proc_mode
-    mysql:datatype: TINYINT
+    mysql:datatype: TINYINT(1)
   - name: bp_rp
     '@id': '#gaia_source.bp_rp'
     datatype: float
@@ -474,9 +474,9 @@ tables:
     mysql:datatype: FLOAT
   - name: rv_method_used
     '@id': '#gaia_source.rv_method_used'
-    datatype: byte
+    datatype: int
     description: rv_method_used
-    mysql:datatype: TINYINT
+    mysql:datatype: TINYINT(1)
   - name: rv_nb_transits
     '@id': '#gaia_source.rv_nb_transits'
     datatype: short
@@ -601,14 +601,14 @@ tables:
     mysql:datatype: DOUBLE
   - name: in_qso_candidates
     '@id': '#gaia_source.in_qso_candidates'
-    datatype: byte
+    datatype: boolean
     description: in_qso_candidates
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: in_galaxy_candidates
     '@id': '#gaia_source.in_galaxy_candidates'
-    datatype: byte
+    datatype: boolean
     description: in_galaxy_candidates
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: non_single_star
     '@id': '#gaia_source.non_single_star'
     datatype: short
@@ -616,44 +616,44 @@ tables:
     mysql:datatype: SMALLINT
   - name: has_xp_continuous
     '@id': '#gaia_source.has_xp_continuous'
-    datatype: byte
+    datatype: boolean
     description: has_xp_continuous
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: has_xp_sampled
     '@id': '#gaia_source.has_xp_sampled'
-    datatype: byte
+    datatype: boolean
     description: has_xp_sampled
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: has_rvs
     '@id': '#gaia_source.has_rvs'
-    datatype: byte
+    datatype: boolean
     description: has_rvs
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: has_epoch_photometry
     '@id': '#gaia_source.has_epoch_photometry'
-    datatype: byte
+    datatype: boolean
     description: has_epoch_photometry
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: has_epoch_rv
     '@id': '#gaia_source.has_epoch_rv'
-    datatype: byte
+    datatype: boolean
     description: has_epoch_rv
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: has_mcmc_gspphot
     '@id': '#gaia_source.has_mcmc_gspphot'
-    datatype: byte
+    datatype: boolean
     description: has_mcmc_gspphot
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: has_mcmc_msc
     '@id': '#gaia_source.has_mcmc_msc'
-    datatype: byte
+    datatype: boolean
     description: has_mcmc_msc
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: in_andromeda_survey
     '@id': '#gaia_source.in_andromeda_survey'
-    datatype: byte
+    datatype: boolean
     description: in_andromeda_survey
-    mysql:datatype: TINYINT
+    mysql:datatype: BOOLEAN
   - name: classprob_dsc_combmod_quasar
     '@id': '#gaia_source.classprob_dsc_combmod_quasar'
     datatype: float
